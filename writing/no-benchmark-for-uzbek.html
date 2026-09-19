@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>There is no benchmark for Uzbek — Kattabek Norbaev</title>
+<meta name="description" content="Fine-tuning is the part people ask about. For a low-resource language, the hard problem is deciding what correct means when nobody has defined it yet.">
+<meta name="author" content="Kattabek Norbaev">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="There is no benchmark for Uzbek">
+<meta property="og:description" content="For a low-resource language, the hard problem is deciding what correct means when nobody has defined it yet.">
+<meta property="article:published_time" content="2026-03-14">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/writing$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="../about.html">about</a>
+    <a href="../projects.html">projects</a>
+    <a href="../writing.html" aria-current="page">writing</a>
+    <a href="../now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+  <article class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat writing/no-benchmark-for-uzbek.md</b></p>
+    <div class="blk__out post">
+
+      <h1>There is no benchmark for Uzbek</h1>
+      <p class="note"><time datetime="2026-03-14">14 March 2026</time></p>
+
+      <p>Fine-tuning is the part people ask about. It&rsquo;s maybe a tenth of the work.</p>
+
+      <p>Most of building <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a> has been data. Uzbek text on the internet arrives in two alphabets, with orthography that varies by decade and by region, and a meaningful share of what looks like Uzbek is machine-translated Russian. That last category is the dangerous one. It reads fluently, it passes a quick skim, and it teaches the model a version of the language nobody actually speaks. Bad data that looks bad is an inconvenience. Bad data that looks good is a problem you find six weeks later.</p>
+
+      <p>Then you rent GPUs, and you feel every hour of it in a way you don&rsquo;t when someone else is paying for compute. It makes you disciplined about what you try. I don&rsquo;t think that&rsquo;s been bad for the work.</p>
+
+      <p>But the genuinely hard part isn&rsquo;t training. It&rsquo;s knowing whether what came out is any good.</p>
+
+      <p>If you build in English you reach for a benchmark. There are dozens, they&rsquo;re contested, people argue about whether they measure anything real &mdash; and all of that arguing is a luxury. It means a shared definition of correct exists to disagree with.</p>
+
+      <p>For Uzbek there isn&rsquo;t one worth using. So you write your own evaluation set. Which means you are choosing the questions, choosing the right answers, and then grading yourself against your own answer key. That is circular, and I think you have to say so out loud rather than quietly reporting the number it produces.</p>
+
+      <p>What we do instead is lean on real usage. The model answers only from documents a customer&rsquo;s own team has approved, so there is a ground truth sitting right there. When it can&rsquo;t answer, a human operator takes the thread &mdash; and that handoff is also a label. Every escalation is a recorded instance of the model being wrong, or at least not confident enough to be right, annotated by someone who knew the correct answer. Accuracy and latency get measured against that, not against a benchmark I wrote for myself.</p>
+
+      <p>It&rsquo;s slower than a leaderboard and considerably less satisfying to put in a deck. It has the advantage of being true.</p>
+
+      <p>People say &ldquo;low-resource&rdquo; as though it means few speakers. There are something like 35 million Uzbek speakers. What&rsquo;s missing isn&rsquo;t people, it&rsquo;s the scaffolding &mdash; the corpora, the benchmarks, the tokenisers that don&rsquo;t mangle the morphology, the decade of published work everyone building in English gets to stand on without noticing it&rsquo;s there.</p>
+
+      <p>So you build the scaffolding first, and you do it without the thing you&rsquo;re building. That&rsquo;s the whole job, really.</p>
+
+      <hr>
+      <p><a href="../writing.html">&larr; back to writing</a></p>
+
+    </div>
+  </article>
+</main>
+
+<div class="shell">
+  <div class="stream" id="stream" aria-live="polite"></div>
+  <form class="prompt" autocomplete="off">
+    <label class="sig" for="prompt-input">$</label>
+    <input class="prompt__input" id="prompt-input" name="command" type="text"
+           spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-label="Terminal command input"
+           placeholder="type `help` and press enter">
+  </form>
+</div>
+
+<footer class="foot">
+  <p class="blk__cmd"><span class="sig">$</span> <b>cat contact.txt</b></p>
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

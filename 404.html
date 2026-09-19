@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — no such file or directory</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="/index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="/about.html">about</a>
+    <a href="/projects.html">projects</a>
+    <a href="/writing.html">writing</a>
+    <a href="/now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cd <span id="wrong-path">.</span></b></p>
+    <div class="blk__out">
+      <h1>cd: no such file or directory</h1>
+      <p>Nothing lives at that address. Either I moved it, or you invented it.</p>
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~</b></p>
+    <div class="blk__out">
+      <ul class="dir">
+        <li><a href="/index.html">home/</a><span>back to the start</span></li>
+        <li><a href="/about.html">about/</a><span>the long version</span></li>
+        <li><a href="/projects.html">projects/</a><span>things I&rsquo;ve built</span></li>
+        <li><a href="/writing.html">writing/</a><span>essays and notes</span></li>
+        <li><a href="/now.html">now/</a><span>what I&rsquo;m doing</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">error 404 &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script>
+  /* Show the path they actually asked for, safely as text. */
+  var slot = document.getElementById('wrong-path');
+  if (slot) slot.textContent = location.pathname + location.search;
+</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

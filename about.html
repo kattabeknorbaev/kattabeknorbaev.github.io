@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>About — Kattabek Norbaev</title>
+<meta name="description" content="The long version: a village outside Samarkand, a selective boarding school on the Cambridge system, a gap year that wasn't the plan, and what I've been building since.">
+<meta name="author" content="Kattabek Norbaev">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="About — Kattabek Norbaev">
+<meta property="og:description" content="The long version: a village outside Samarkand, a Cambridge-system boarding school, and what I've been building since.">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/about$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="about.html" aria-current="page">about</a>
+    <a href="projects.html">projects</a>
+    <a href="writing.html">writing</a>
+    <a href="now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat about.md</b></p>
+    <div class="blk__out post">
+
+      <h1>The long version</h1>
+
+      <p>I&rsquo;m Kattabek. I&rsquo;m 17, I&rsquo;m from Samarkand, and I&rsquo;m in Tashkent for the year.</p>
+
+      <p>My grandfather picked the name before I was born. It means <em>Big Bek</em>. I&rsquo;ve spent a while trying to build things that earn it.</p>
+
+      <p>I grew up in a village outside Samarkand. At seven my job was walking the cows out to the fields in the morning. While they ate, my friends and I swam in an irrigation canal that was too deep for us, climbed mulberry trees for fruit we hadn&rsquo;t asked for, and came back when we got hungry. Nature wasn&rsquo;t scenery. It was just where the day happened.</p>
+
+      <p>In seventh grade I got into Presidential School in Samarkand and moved onto campus. The Presidential Schools are a small network of selective state boarding schools set up across Uzbekistan a few years ago &mdash; entry is by exam, teaching is in English, and the curriculum is Cambridge rather than the national one. I did my A Levels there in Computer Science, Mathematics and Physics.</p>
+
+      <h2>why the gap year</h2>
+
+      <p>It wasn&rsquo;t the plan. I was admitted to Yonsei &mdash; Underwood International College, Creative Technology Management and Quantitative Risk Management &mdash; on a full tuition scholarship, and then my visa was refused. The year I&rsquo;d organised my life around stopped existing.</p>
+
+      <p>So I&rsquo;m here instead, working. I write from <a href="https://satashkent.uz" rel="noopener noreferrer" target="_blank">SATashkent</a> most days &mdash; the prep centre where I studied for my own SAT, which turns out to be the best place in the city for locking in. If you&rsquo;re looking for me, that&rsquo;s where I am.</p>
+
+      <p>Though at the moment I&rsquo;m not there much. I&rsquo;m moving around a fair bit, working through university applications again, and trying to raise funding for Tomaris.</p>
+
+      <p>It has been a better year than the one I&rsquo;d planned. I&rsquo;m not going to pretend that was obvious in September.</p>
+
+      <h2>what I&rsquo;m working on</h2>
+
+      <p><strong>Tomaris</strong> &mdash; co-founder and lead engineer, since January 2026. An AI platform for the Uzbek language. I collected and cleaned the training data, fine-tuned the model on rented GPUs, and built everything around it: inference pipeline, RAG, auth, API, the web app. I run evaluations on accuracy and latency and improve the model from what real usage exposes.</p>
+
+      <p>The reason it exists: most institutions here run their AI on a foreign API, which means Uzbek is an afterthought and their documents leave the country. Tomaris is built the other way round &mdash; trained for the language rather than translated into it, answering only from sources the customer&rsquo;s own team has approved, handing off to a named operator with the full thread attached when it hits something it shouldn&rsquo;t answer. Roughly a thousand users since launch.</p>
+
+      <p>Uzbek is a low-resource language, so a lot of this is the unglamorous part &mdash; finding data, cleaning data, deciding what &ldquo;correct&rdquo; even means when there&rsquo;s no benchmark to check against.</p>
+
+      <p><strong>Oqoo</strong> &mdash; CTO. I run the technical side of an early-stage tutoring marketplace for Central Asia: verified tutors for IELTS, SAT, UNT and the rest, system-computed student metrics so nobody can pad a profile, and no commission taken out of the lesson.</p>
+
+
+      <p><strong><a href="https://step12.uz" rel="noopener noreferrer" target="_blank">Step12</a></strong> &mdash; SAT instructor. I studied for the SAT on my own, because my school didn&rsquo;t teach it, so I have a decent map of where people get stuck. Teaching is also the fastest way I know to find the holes in my own understanding; a room of teenagers will not accept a hand-wave.</p>
+
+      <h2>the thread running through it</h2>
+
+      <p>Before all of that, most of what I built was for people the software industry doesn&rsquo;t design for. A <a href="projects.html">browser extension</a> that catches scams written in Uzbek, because scam detection trained on English misses homoglyphs and the particular way urgency is phrased here. An OCR tool that turns documents into Braille. A free tutoring network for students in villages without one nearby. Even the first thing I ever ran properly &mdash; a service that let 6,000 people buy Telegram Premium, which simply wasn&rsquo;t purchasable here with the cards anyone actually holds &mdash; was the same complaint in a smaller form.</p>
+
+      <p>Somewhere in between I spent a few weeks at Sam Auto doing 3D and CAD work on a bus production line, which is the only time I&rsquo;ve watched something I modelled get welded. I recommend it. It recalibrates what &ldquo;shipped&rdquo; means.</p>
+
+      <p>The research came out of the same place: I spent a while reading phishing samples at two in the morning trying to work out why the good ones work, ended up with an NLP model at 97.5% accuracy on Uzbek-language Telegram scams, and <a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">published it</a>.</p>
+
+      <p>Cybersecurity stopped looking like a technical problem somewhere in the middle of that. The most sophisticated model in the world doesn&rsquo;t help someone who clicked because the message invoked family obligation in a way no English-language training set has ever seen. That&rsquo;s a linguistics problem and a sociology problem wearing a technical hat.</p>
+
+      <p>Which is roughly where I want to end up: somewhere between computer science, AI and computational linguistics. I don&rsquo;t think those are three fields.</p>
+
+      <h2>how I work</h2>
+      <ul>
+        <li>When something gets my attention I go all the way down. Obsession isn&rsquo;t a side effect for me, it&rsquo;s the method &mdash; and I&rsquo;ve had to learn <a href="writing/leaving-crypto.html">when to point it somewhere else</a>.</li>
+        <li>Ship the small version first. Almost everything I know came from something in production, not something in a plan.</li>
+        <li>Build for the place you&rsquo;re actually in. Uzbek-first, not Uzbek-as-a-translation-layer.</li>
+        <li>Ask &ldquo;does this work for everyone?&rdquo; before &ldquo;does this work for me?&rdquo;</li>
+        <li>If I can&rsquo;t explain it simply, I don&rsquo;t understand it yet.</li>
+      </ul>
+
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat interests.txt</b></p>
+    <div class="blk__out post">
+
+      <h2>mountains</h2>
+      <p>I love mountains. Hiking took over my weekends this year and I don&rsquo;t expect to get it back &mdash; it&rsquo;s the village thing again, in better boots.</p>
+
+      <p>Football, seriously and badly in equal measure: side midfielder and team lead for my school side, three interschool titles. I still play whenever there are eleven of us. And I cycle when I&rsquo;m home in Samarkand &mdash; long distances, flat roads, no particular destination.</p>
+
+      <h2>battles</h2>
+      <p>I&rsquo;m into history, but specifically the campaigns. How armies actually moved, what supply lines did to ambition, why a given battle broke the way it did.</p>
+
+      <p>Alexander is the one I keep coming back to &mdash; and less for the conquests than for the speech at Opis, where a mutinous army that had followed him to the edge of the world finally refused, and he talked them out of it. A man who won every battle he fought, and the hardest thing he ever did was change some minds.</p>
+
+      <h2>on the screen, not working</h2>
+      <p>CS2, PES, and the Spider-Man games. <em>Mr. Robot</em> is the series &mdash; unsurprising given the day job, and my Telegram picture is still a reference to it. <em>Interstellar</em> is the film, and I won&rsquo;t be taking questions.</p>
+
+      <p>Song: <em>Fever</em>, Buckshot and Fakemink. Weather: rain, cloud, low light, just enough wind to notice. Best conditions there are for getting anything done.</p>
+
+      <h2>currently curious about</h2>
+      <p>Where AI models actually go from here, and how much of the security stack survives it. Cryptography. Open source. The uncomfortable overlap between protecting people and surveilling them, which I don&rsquo;t think I&rsquo;ve resolved.</p>
+
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat ~/.config/setup</b></p>
+    <div class="blk__out">
+      <ul class="facts">
+        <li><b>OS</b><span>Tails, Windows 11 (Atlas), Ubuntu <em>&mdash; Linux, but never Arch; I have things to ship</em></span></li>
+        <li><b>Languages</b><span>Python, TypeScript, JavaScript, Java, C++</span></li>
+        <li><b>Front end</b><span>React, Next.js, Tailwind, shadcn/ui</span></li>
+        <li><b>Back end</b><span>Node.js, PostgreSQL, MySQL, REST APIs</span></li>
+        <li><b>AI</b><span>Fine-tuning, RAG, evaluations, Hugging Face Transformers, LLM APIs, Azure AI</span></li>
+        <li><b>Tools</b><span>Git, Vercel, Cloudflare, Claude Code, Cursor, Opencode</span></li>
+        <li><b>Spoken</b><span>Uzbek natively, English fluently, Russian moderately &middot; Korean I can read and follow the basics of, Arabic I can read</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat results.txt</b></p>
+    <div class="blk__out">
+      <ul class="facts">
+        <li><b>A Levels</b><span>A* Computer Science, A* Mathematics, A Physics</span></li>
+        <li><b>SAT</b><span>1570 <em>&mdash; 800 Maths, 770 reading &amp; writing</em></span></li>
+        <li><b>IELTS</b><span>7.5 <em>&mdash; 8.5 listening, 8 reading, 7 writing, 7 speaking</em></span></li>
+        <li><b>FLEX &rsquo;26</b><span>Finalist &mdash; Future Leaders Exchange, U.S. Department of State <em>(fully funded)</em></span></li>
+        <li><b>Yonsei</b><span>Admitted &mdash; Underwood International College, full tuition scholarship <em>(visa refused, hence the gap year)</em></span></li>
+        <li><b>TKS</b><span>$4,000 scholarship, The Knowledge Society</span></li>
+        <li><b>ClimateScience</b><span>Olympiad semi-finalist, 2024 <em>&mdash; top ~3% of 100,000</em></span></li>
+        <li><b>English Olympiad</b><span>1st, 2025 &middot; 3rd, regional <em>&mdash; of 100+ district winners</em></span></li>
+        <li><b>Science Fair</b><span>Winner, two consecutive years</span></li>
+        <li><b>Published</b><span>NLP phishing detection, <abbr title="American Journal of Engineering and Life Sciences">AJEL</abbr> 2025 &mdash; <a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">paper</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat timeline.txt</b></p>
+    <div class="blk__out">
+      <ul class="posts">
+        <li><time>2026&ndash;</time><span>Co-founder &amp; lead engineer &mdash; <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris AI</a></span></li>
+        <li><time>2026&ndash;</time><span>SAT instructor &mdash; <a href="https://step12.uz" rel="noopener noreferrer" target="_blank">Step12</a></span></li>
+        <li><time>2026&ndash;</time><span>CTO &mdash; <a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">Oqoo</a></span></li>
+        <li><time>2025</time><span>Research intern &mdash; nuclear physics, Samarkand State University (IAEA-funded lab)</span></li>
+        <li><time>2025</time><span>Tech &amp; manufacturing intern &mdash; Sam Auto, 3D and CAD work on the bus production line</span></li>
+        <li><time>2023&ndash;25</time><span>Content creator &mdash; Alpha Hunters</span></li>
+        <li><time>2023&ndash;24</time><span>Founder &mdash; TG Premium Connect</span></li>
+        <li><time>2021&ndash;26</time><span>Presidential School in Samarkand</span></li>
+      </ul>
+      <p class="note" style="margin-top:1.25rem">Full CV on request &mdash; <a href="mailto:kattabeknorbayev@gmail.com">email me</a>, or <a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book fifteen minutes</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="shell">
+  <div class="stream" id="stream" aria-live="polite"></div>
+  <form class="prompt" autocomplete="off">
+    <label class="sig" for="prompt-input">$</label>
+    <input class="prompt__input" id="prompt-input" name="command" type="text"
+           spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-label="Terminal command input"
+           placeholder="type `help` and press enter">
+  </form>
+</div>
+
+<footer class="foot">
+  <p class="blk__cmd"><span class="sig">$</span> <b>cat contact.txt</b></p>
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

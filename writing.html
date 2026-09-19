@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Writing — Kattabek Norbaev</title>
+<meta name="description" content="Notes and essays, mostly about things I'm building.">
+<meta name="author" content="Kattabek Norbaev">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Writing — Kattabek Norbaev">
+<meta property="og:description" content="Notes and essays, mostly about things I'm building.">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/writing$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="about.html">about</a>
+    <a href="projects.html">projects</a>
+    <a href="writing.html" aria-current="page">writing</a>
+    <a href="now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/writing</b></p>
+    <div class="blk__out">
+      <h1>Writing.</h1>
+      <p>I write when I&rsquo;m trying to explain something to myself. If it survives the explaining, it ends up here.</p>
+    </div>
+  </section>
+
+  <section class="blk">
+    <!-- EDIT: one <li> per post, newest first.
+         Local post -> href="writing/your-slug.html"  (copy writing/hello.html)
+         Elsewhere  -> full URL + <span class="ext">[telegram]</span> etc. -->
+    <ul class="posts">
+      <li>
+        <time datetime="2026-09-19">2026.09.19</time>
+        <a href="writing/hello.html">Why I built this site by hand</a>
+      </li>
+      <li>
+        <time datetime="2026-05-30">2026.05.30</time>
+        <a href="writing/troxler.html">How to exit the simulation using a patch of grass</a>
+      </li>
+      <li>
+        <time datetime="2026-03-14">2026.03.14</time>
+        <a href="writing/no-benchmark-for-uzbek.html">There is no benchmark for Uzbek</a>
+      </li>
+      <li>
+        <time datetime="2025-12-30">2025.12.30</time>
+        <a href="writing/leaving-crypto.html">Leaving the charts</a>
+      </li>
+      <li>
+        <time datetime="2025-06-11">2025.06.11</time>
+        <a href="writing/scam-detector-uzbek.html">Your scam detector doesn&rsquo;t speak Uzbek</a>
+      </li>
+      <li>
+        <time datetime="2025-02-05">2025.02.05</time>
+        <a href="writing/volunteers-werent-the-problem.html">The volunteers weren&rsquo;t the problem</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat README</b></p>
+    <div class="blk__out">
+      <p class="note">Posts go up when they&rsquo;re ready, not on a schedule. Nothing here is a finished opinion; it&rsquo;s just where I got to. Shorter things end up on <a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="noopener noreferrer" target="_blank">my Telegram channel</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="shell">
+  <div class="stream" id="stream" aria-live="polite"></div>
+  <form class="prompt" autocomplete="off">
+    <label class="sig" for="prompt-input">$</label>
+    <input class="prompt__input" id="prompt-input" name="command" type="text"
+           spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-label="Terminal command input"
+           placeholder="type `help` and press enter">
+  </form>
+</div>
+
+<footer class="foot">
+  <p class="blk__cmd"><span class="sig">$</span> <b>cat contact.txt</b></p>
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

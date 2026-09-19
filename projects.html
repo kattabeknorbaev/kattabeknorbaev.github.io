@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Projects — Kattabek Norbaev</title>
+<meta name="description" content="Tomaris, Oqoo, Clauso, Conceptaa, BrailleBridge, Himoya, EduCam — what I've built and why.">
+<meta name="author" content="Kattabek Norbaev">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects — Kattabek Norbaev">
+<meta property="og:description" content="Tomaris, Oqoo, Clauso, Conceptaa, BrailleBridge, Himoya, EduCam — what I've built and why.">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/projects$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="about.html">about</a>
+    <a href="projects.html" aria-current="page">projects</a>
+    <a href="writing.html">writing</a>
+    <a href="now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls -la ~/projects</b></p>
+    <div class="blk__out">
+      <h1>What I&rsquo;ve built.</h1>
+      <p>Not a portfolio so much as a record. Nearly all of it started as a problem someone I know actually had. About 35,000 people across 15 countries have used one of these.</p>
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/current</b></p>
+    <ol class="proj">
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2026</span>
+          <h2 class="proj__name"><a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">tomaris.ai</a></h2>
+          <span class="proj__role">co-founder &amp; lead engineer</span>
+          <span class="proj__badge proj__badge--live">live</span>
+        </div>
+        <p class="proj__desc">An AI platform for the Uzbek language. I collected and cleaned the training data, fine-tuned the model on rented GPUs, and built everything around it &mdash; inference pipeline, RAG, auth, API, web app &mdash; then set up evaluations for accuracy and latency so quality moves on evidence rather than vibes. It answers only from documents the customer&rsquo;s team has approved and hands off to a named operator, with the thread attached, when it shouldn&rsquo;t answer. ~1,000 users since launch. Currently raising.</p>
+        <ul class="proj__tags">
+          <li>llm</li>
+          <li>fine-tuning</li>
+          <li>rag</li>
+          <li>evals</li>
+          <li>next.js</li>
+        </ul>
+        <p class="proj__links"><a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">tomaris.ai</a></p>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2026</span>
+          <h2 class="proj__name"><a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">oqoo.ai</a></h2>
+          <span class="proj__role">cto</span>
+          <span class="proj__badge proj__badge--live">live</span>
+        </div>
+        <p class="proj__desc">I run the technical side of this one. A marketplace for exam prep &mdash; IELTS, SAT, UNT, TOEFL, AP, IB, A-Level, NUET &mdash; connecting students with tutors across Central Asia. An operator verifies each tutor&rsquo;s identity, documents and real exam result; progress metrics are computed by the system so nobody can pad their own profile. Zero commission on lessons: students pay tutors directly and tutors keep the full fee.</p>
+        <ul class="proj__tags">
+          <li>marketplace</li>
+          <li>scheduling</li>
+          <li>payments</li>
+          <li>edtech</li>
+        </ul>
+        <p class="proj__links"><a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">oqoo.ai</a></p>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2025</span>
+          <h2 class="proj__name">clauso</h2>
+          <span class="proj__role">founder</span>
+          <span class="proj__badge"><span class="todo">status?</span></span>
+        </div>
+        <p class="proj__desc">Terms of service, rulesets and policies are written to be agreed to, not read. Clauso runs them through NLP and structured reasoning to surface what&rsquo;s actually implied &mdash; who holds decision authority, what you&rsquo;ve assumed by signing, where your risk sits &mdash; and lays it out as cards a non-lawyer can follow.</p>
+        <ul class="proj__tags">
+          <li>nlp</li>
+          <li>full-stack</li>
+          <li>governance</li>
+        </ul>
+        <p class="proj__links"><a href="#"><span class="todo">link?</span></a></p>
+      </li>
+
+    </ol>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/shipped</b></p>
+    <ol class="proj">
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2025</span>
+          <h2 class="proj__name"><a href="https://conceptaa.com" rel="noopener noreferrer" target="_blank">conceptaa.com</a></h2>
+          <span class="proj__role">founder</span>
+          <span class="proj__badge proj__badge--live">live</span>
+        </div>
+        <p class="proj__desc">AI mind-mapping for students &mdash; paste in what you&rsquo;re trying to learn, get back a structure you can actually hold in your head. Built full-stack in React and TypeScript with ML-based structuring. Around 20,000 users across 15 countries and 100,000+ interactions.</p>
+        <ul class="proj__tags">
+          <li>react</li>
+          <li>typescript</li>
+          <li>ml</li>
+          <li>edtech</li>
+        </ul>
+        <p class="proj__links"><a href="https://conceptaa.com" rel="noopener noreferrer" target="_blank">conceptaa.com</a></p>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2025</span>
+          <h2 class="proj__name"><a href="https://braillebridge.xyz" rel="noopener noreferrer" target="_blank">braillebridge.xyz</a></h2>
+          <span class="proj__role">founder</span>
+          <span class="proj__badge proj__badge--live">live</span>
+        </div>
+        <p class="proj__desc">Document access for blind readers. OCR pulls the text out of an image or a scan, and it comes back as Braille. Most documents that circulate here are photographs of paper, which makes them invisible to a screen reader &mdash; this closes that gap. Around 15,000 users and 89,000+ usage events.</p>
+        <ul class="proj__tags">
+          <li>ocr</li>
+          <li>react</li>
+          <li>accessibility</li>
+        </ul>
+        <p class="proj__links"><a href="https://braillebridge.xyz" rel="noopener noreferrer" target="_blank">braillebridge.xyz</a></p>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2024</span>
+          <h2 class="proj__name">himoya</h2>
+          <span class="proj__role">creator</span>
+          <span class="proj__badge">extension</span>
+        </div>
+        <p class="proj__desc">A browser extension that catches scams aimed at Uzbek speakers. It flags forged verification badges, unicode homoglyphs and the specific grammar of manufactured urgency, across 171 keyword patterns. Built it after watching a classmate&rsquo;s father come within one tap of sending $200 to a fake account. Thousands of people have used it since.</p>
+        <ul class="proj__tags">
+          <li>browser-extension</li>
+          <li>security</li>
+          <li>nlp</li>
+        </ul>
+        <p class="proj__links"><a href="#"><span class="todo">link?</span></a></p>
+      </li>
+
+    </ol>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/community</b></p>
+    <ol class="proj">
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2024&ndash;</span>
+          <h2 class="proj__name">educam</h2>
+          <span class="proj__role">co-founder</span>
+          <span class="proj__badge">non-profit</span>
+        </div>
+        <p class="proj__desc">Free A-Level tutoring for students who couldn&rsquo;t reach any, mostly in villages. 12 teachers, 158 students. The first version burned volunteers out, so I rebuilt the system around rotating schedules capped at four students per cycle and question-led sessions submitted in advance &mdash; teacher retention went from 30% to 85%.</p>
+        <ul class="proj__tags">
+          <li>education</li>
+          <li>operations</li>
+        </ul>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2024</span>
+          <h2 class="proj__name">bytebuddies</h2>
+          <span class="proj__role">co-founder</span>
+          <span class="proj__badge">club</span>
+        </div>
+        <p class="proj__desc">A beginner programming and web development club at school. 28 members, 33 sessions, front-end and back-end. Every member finished with their own site or small app running.</p>
+        <ul class="proj__tags">
+          <li>teaching</li>
+          <li>web</li>
+        </ul>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2023</span>
+          <h2 class="proj__name">school telegram platform</h2>
+          <span class="proj__role">developer</span>
+          <span class="proj__badge">archived</span>
+        </div>
+        <p class="proj__desc">Announcements, homework, feedback and an anonymous forum, all inside Telegram, because that&rsquo;s where everyone already was. Used across the school for two years.</p>
+        <ul class="proj__tags">
+          <li>telegram-bot</li>
+          <li>internal-tools</li>
+        </ul>
+      </li>
+
+    </ol>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/earlier</b></p>
+    <ol class="proj">
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2023&ndash;24</span>
+          <h2 class="proj__name">tg premium connect</h2>
+          <span class="proj__role">founder &amp; manager</span>
+        </div>
+        <p class="proj__desc">Telegram Premium couldn&rsquo;t be bought here with the payment methods people actually have, so I built the bridge &mdash; 6,000+ users got access through local payment systems. I ran the growth side too: promotions across Instagram and Telegram that did 2.7M+ views nationwide.</p>
+        <ul class="proj__tags">
+          <li>telegram</li>
+          <li>payments</li>
+          <li>growth</li>
+        </ul>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2023&ndash;25</span>
+          <h2 class="proj__name">alpha hunters</h2>
+          <span class="proj__role">content creator &amp; editor</span>
+        </div>
+        <p class="proj__desc">Short-form video for a finance media channel with a 10,000+ audience &mdash; a memecoin channel, at the time. I made the non-promotional, risk-aware side of it in Premiere Pro; engagement went up about 25%. I&rsquo;ve since <a href="writing/leaving-crypto.html">written about leaving that world</a>, which I think is the more useful thing I got out of it.</p>
+        <ul class="proj__tags">
+          <li>premiere-pro</li>
+          <li>short-form</li>
+          <li>media</li>
+        </ul>
+      </li>
+
+    </ol>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat ~/research/README</b></p>
+    <div class="blk__out">
+      <h2>AI phishing detection for Uzbek Telegram users</h2>
+      <p>Lead researcher and author. I read through 1,000+ phishing samples looking for what the effective ones share &mdash; linguistic patterns, unicode homoglyphs, the psychology of engineered urgency &mdash; then built an NLP model that reaches 97.5% accuracy on them, plus a policy framework for acting on it.</p>
+      <p>The wider point: security research is overwhelmingly done in English, on English, and the tooling inherits that. Under-resourced language environments get the leftovers.</p>
+      <p>Published in the <em>American Journal of Engineering and Life Sciences</em>, 2025.</p>
+      <p class="proj__links"><a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">read the paper</a></p>
+    </div>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects | tail</b></p>
+    <div class="blk__out">
+      <p class="note">Half-finished things, experiments and forks live on <a href="https://github.com/kattabeknorbaev" rel="noopener noreferrer" target="_blank">GitHub</a>. If you want to talk about any of these, <a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a>.</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="shell">
+  <div class="stream" id="stream" aria-live="polite"></div>
+  <form class="prompt" autocomplete="off">
+    <label class="sig" for="prompt-input">$</label>
+    <input class="prompt__input" id="prompt-input" name="command" type="text"
+           spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-label="Terminal command input"
+           placeholder="type `help` and press enter">
+  </form>
+</div>
+
+<footer class="foot">
+  <p class="blk__cmd"><span class="sig">$</span> <b>cat contact.txt</b></p>
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

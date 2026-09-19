@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- This is also the TEMPLATE for new posts. Copy it to writing/your-slug.html,
+     change the title, description, dates and body, then add a line to
+     writing.html. That is the whole publishing system. -->
+<title>Why I built this site by hand — Kattabek Norbaev</title>
+<meta name="description" content="On hand-written HTML, small websites, and owning the thing your name points at.">
+<meta name="author" content="Kattabek Norbaev">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why I built this site by hand">
+<meta property="og:description" content="On hand-written HTML, small websites, and owning the thing your name points at.">
+<meta property="article:published_time" content="2026-09-19">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/writing$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="../about.html">about</a>
+    <a href="../projects.html">projects</a>
+    <a href="../writing.html" aria-current="page">writing</a>
+    <a href="../now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+  <article class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat writing/hello.md</b></p>
+    <div class="blk__out post">
+
+      <h1>Why I built this site by hand</h1>
+      <p class="note"><time datetime="2026-09-19">19 September 2026</time></p>
+
+      <p>I spend my days on systems with real weight to them &mdash; retrieval pipelines, approval flows, a marketplace with money moving through it. So when it came to the page with my own name on it, the instinct was to reach for the same tooling. A framework, a build step, a component library, a deploy pipeline.</p>
+
+      <p>It would have rendered these four paragraphs.</p>
+
+      <p>So this one is HTML. You can read the entire site in a text editor. It will still open in fifteen years, which is longer than most of my dependencies have survived.</p>
+
+      <h2>what that buys</h2>
+      <ul>
+        <li>It loads instantly, because there is almost nothing to load.</li>
+        <li>Nothing tracks you. No analytics script, no cookie banner to dismiss.</li>
+        <li>When I want to change a sentence, I change the sentence.</li>
+      </ul>
+
+      <h2>what it costs</h2>
+      <p>Repetition. The header is copied into every page, so changing the navigation means changing it five times. That is a fine trade at five pages. Somewhere around twenty it stops being fine, and that is the moment to reach for a static site generator &mdash; not before.</p>
+
+      <p>This is the same judgement call I keep running into at work, just smaller. The question is never which tool is more powerful. It is how much machinery the problem actually deserves.</p>
+
+      <blockquote>Build the smallest thing that solves the problem you actually have.</blockquote>
+
+      <p>Anyway. The site works. Back to the things it is meant to point at.</p>
+
+      <hr>
+      <p><a href="../writing.html">&larr; back to writing</a></p>
+
+    </div>
+  </article>
+</main>
+
+<div class="shell">
+  <div class="stream" id="stream" aria-live="polite"></div>
+  <form class="prompt" autocomplete="off">
+    <label class="sig" for="prompt-input">$</label>
+    <input class="prompt__input" id="prompt-input" name="command" type="text"
+           spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-label="Terminal command input"
+           placeholder="type `help` and press enter">
+  </form>
+</div>
+
+<footer class="foot">
+  <p class="blk__cmd"><span class="sig">$</span> <b>cat contact.txt</b></p>
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
