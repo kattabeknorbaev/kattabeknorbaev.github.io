@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" data-theme="amber" data-crt="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Is &ldquo;APK Qo&rsquo;riqchi&rdquo; spying on you? — Kattabek Norbaev</title>
+<meta name="description" content="A code review of APK Qo'riqchi 1.2.15, the Android app on more than a million Uzbek phones. It does not spy. The risk is what its permissions would let a future update do.">
+<meta name="author" content="Kattabek Norbaev">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Is &quot;APK Qo'riqchi&quot; spying on you?">
+<meta property="og:description" content="A code review of APK Qo'riqchi 1.2.15. It does not spy. The risk is what its permissions would let a future update do.">
+<meta property="article:published_time" content="2026-10-21">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../css/style.css">
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+</head>
+
+<body data-since="2026">
+<a class="skip" href="#main">skip to content</a>
+
+<header class="bar">
+  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/writing$</span></a>
+  <nav class="bar__nav" aria-label="Primary">
+    <a href="../about.html">about</a>
+    <a href="../projects.html">projects</a>
+    <a href="../writing.html" aria-current="page">writing</a>
+    <a href="../now.html">now</a>
+  </nav>
+  <div class="bar__tools">
+    <button class="tool" type="button" data-toggle="theme">amber</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+  </div>
+</header>
+
+<main id="main">
+  <article class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>cat writing/apk-qoriqchi.md</b></p>
+    <div class="blk__out post">
+
+      <h1>Is &ldquo;APK Qo&rsquo;riqchi&rdquo; spying on you?</h1>
+      <p class="note"><time datetime="2026-10-21">21 October 2026</time> &middot; code review of APK Qo&rsquo;riqchi version 1.2.15 (<code>com.baxtiyorov.security</code>), the current Google Play version.</p>
+
+      <h2>Short answer</h2>
+
+      <p>The current version does not spy on you. I found no code that sends your data anywhere, reads your messages, or takes commands from outside. But it does a few things it doesn&rsquo;t clearly tell you, and it holds permissions so powerful that the real question isn&rsquo;t &ldquo;is it spying today?&rdquo; but &ldquo;who decides what it does tomorrow?&rdquo;</p>
+
+      <h2>What I did</h2>
+
+      <ul>
+        <li>Checked the file with Google&rsquo;s official signature tool. It is the genuine Google Play build, not modified, and not one of the fake &ldquo;APK Qo&rsquo;riqchi.apk&rdquo; files going around on Telegram.</li>
+        <li>Decompiled all of the app&rsquo;s code (about 3,900 classes) and searched every piece of text inside it for servers, website addresses, IP addresses, Telegram bot tokens and hidden or encoded data.</li>
+        <li>Read the accessibility service line by line, because it is the part that could read other apps&rsquo; screens.</li>
+        <li>Checked every way data could leave the phone: internet libraries, hidden web pages, disguised text, sending through other apps, the clipboard, and downloading extra code.</li>
+        <li>Checked what it saves on the phone, what runs in the background, and whether what it tells users matches what the code does.</li>
+      </ul>
+
+      <h2>What came back clean</h2>
+
+      <ul>
+        <li><strong>No internet code at all.</strong> No servers, no website addresses, no analytics, no trackers, no ads. The words &ldquo;VirusTotal&rdquo; and &ldquo;upload&rdquo; don&rsquo;t appear anywhere in it. The only network-related parts are Google Play&rsquo;s own license and update checks.</li>
+        <li><strong>No access to your personal data.</strong> It doesn&rsquo;t ask for or use SMS, contacts, calls, location, camera, microphone, phone ID or accounts.</li>
+        <li><strong>Accessibility is used narrowly.</strong> It ignores every app except Android&rsquo;s app installer. It reads only the &ldquo;Install this app?&rdquo; screen, keeps that text in memory for about 8 seconds, and never saves or sends it. The only thing it does is press Cancel or Back.</li>
+        <li><strong>Nothing hidden.</strong> The icon and the notification stay visible, there are no remote commands, and it uninstalls normally.</li>
+      </ul>
+
+      <h2>What it does that you should know</h2>
+
+      <ul>
+        <li><strong>It deletes every <code>.apk</code> file in your Download folder.</strong> That includes ones you downloaded yourself from a browser, not only Telegram ones. It turns on automatically when you finish setup, and there is no separate switch for it.</li>
+        <li><strong>It blocks every install from outside the Play Store.</strong> Its description says it only acts on files from Telegram, but the code never checks where a file came from.</li>
+        <li><strong>It briefly covers the install screen.</strong> For up to 4 seconds it puts a dark layer over the screen that blocks your taps. This isn&rsquo;t mentioned anywhere.</li>
+      </ul>
+
+      <h2>The real risk, explained</h2>
+
+      <p>Today&rsquo;s code is clean. The risk is about what the app is allowed to do, and who controls what it does next.</p>
+
+      <h3>1. It holds the same permissions banking trojans want</h3>
+
+      <p>To work, the app asks you to switch on two of the strongest permissions Android has:</p>
+
+      <ul>
+        <li><strong>Accessibility service.</strong> This lets an app read the text on any screen and press buttons for you. In this app it isn&rsquo;t limited to the installer: Android sends it events from every app you use, and it is only the app&rsquo;s own code that chooses to ignore them.</li>
+        <li><strong>All files access.</strong> This lets an app read and delete any file in your phone&rsquo;s storage, including photos, documents and downloads.</li>
+      </ul>
+
+      <p>On top of that, it can see the full list of apps you have installed (which banks, which messengers, whether you use a VPN), and it has internet permission. Accessibility is exactly the permission that the SMS-stealing trojans in Uzbekistan abuse to read messages and confirmation codes. In version 1.2.15 these powers are used narrowly. But they are switched on, on your phone.</p>
+
+      <h3>2. Android doesn&rsquo;t ask again when the app updates</h3>
+
+      <p>Once you turn on accessibility and all files access, they stay on through every update. Android does not ask you again, and internet permission never asks at all. So a future version could start reading what&rsquo;s on your screen, opening your files and sending them out, without a single new prompt appearing. From the outside, you would have no way to notice.</p>
+
+      <h3>3. Updates arrive silently, and can be forced</h3>
+
+      <p>Google Play updates apps automatically in the background and never shows you what changed in the code. This app also contains code that shows a blocking &ldquo;you must update&rdquo; screen whenever the developer marks an update as high priority. Whatever goes into the next version can be on most of its 1M+ phones within days.</p>
+
+      <h3>4. One personal account controls all of it</h3>
+
+      <p>The app is published from a single personal developer account. It was called &ldquo;Baxtiyorov Dev&rdquo; until 16 October 2026, then renamed to &ldquo;O&rsquo;zbekiston Respublikasi IIV&rdquo; (Ministry of Internal Affairs), while still listing the same personal contact email. Whoever controls that account decides what every installed copy does next. That could be the developer, anyone who gives the developer instructions, or anyone who manages to hack the account, and an account that reaches a million phones is an attractive target. There is no public statement about who builds the app, who reviews it, or who approves updates.</p>
+
+      <h3>5. Nobody independent checks it</h3>
+
+      <p>The code isn&rsquo;t open source, and there is no published independent audit. The &ldquo;Data safety&rdquo; section on Google Play contradicts itself: it says &ldquo;no data collected&rdquo; and also &ldquo;data is encrypted in transit&rdquo;, which only makes sense if something is being sent. Google does scan app updates, but that is an automated check, not a guarantee.</p>
+
+      <h3>6. The app has changed a lot between versions</h3>
+
+      <p>A published critique on 10 October said earlier versions sent fingerprints (hashes) of your APK files to VirusTotal and contained upload code that was switched off. Version 1.2.15, released four days later, has no internet code at all. I also found leftover code suggesting an earlier version read text from other apps&rsquo; windows, including Telegram chats, to work out which app was being installed. I couldn&rsquo;t check those older versions myself, but it shows the app&rsquo;s behaviour isn&rsquo;t fixed. It changes from version to version.</p>
+
+      <h3>7. Pressure to install raises the stakes</h3>
+
+      <p>The app is promoted by police Telegram channels and state TV, and many Play Store reviews describe police, schools or employers telling people to install it. When people can&rsquo;t easily say no, a single bad update would reach a huge number of phones at once, many of them belonging to people who never really chose the app.</p>
+
+      <blockquote>None of this means the app is spying today. It means that by turning on its permissions, you are trusting whoever controls the next update with the ability to read your screen and your files. That kind of trust should be earned through transparency, not assumed.</blockquote>
+
+      <h3>What would make it trustworthy</h3>
+
+      <ul>
+        <li>Limit the accessibility service to the installer apps in its system settings. Android supports this, and then the phone itself would stop sending it events from other apps.</li>
+        <li>Publish the source code, or an independent audit of every release.</li>
+        <li>Fix the Data safety section, and say clearly who owns the app and who approves updates.</li>
+        <li>Make APK auto-delete a separate switch that is clearly explained.</li>
+      </ul>
+
+      <h2>What you can do</h2>
+
+      <ul>
+        <li>Install it only from Google Play. &ldquo;APK Qo&rsquo;riqchi.apk&rdquo; files sent on Telegram are fakes and can be malware.</li>
+        <li>Need to install an APK yourself? Turn off its accessibility service first, or it will cancel the install.</li>
+        <li>Keep APKs you care about outside the Download folder, or the app will delete them.</li>
+        <li>Don&rsquo;t need the protection right now? Turn off its accessibility service (Settings &rarr; Accessibility) and its &ldquo;All files access&rdquo; (Settings &rarr; Apps &rarr; APK Qo&rsquo;riqchi &rarr; Permissions). Those are the two permissions a bad update could misuse.</li>
+        <li>Never install APK files sent in Telegram chats. That is the real danger this app was built to stop.</li>
+        <li><strong>My personal advice is just don&rsquo;t install</strong></li>
+      </ul>
+
+      <h2>Technical details</h2>
+
+<pre>Package:              com.baxtiyorov.security
+Version:              1.2.15 (versionCode 40)
+Base APK SHA-256:     ae0bd07afbcdf5f98b1465b45ba3e24165fc39b97f0370681701226cc10eded5
+Signing cert SHA-256: 1bb794a154ed8261bb9d30973803d05751823efb6a6d6c1a4df51248d94d552b
+Play stamp SHA-256:   3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d</pre>
+
+      <p class="note">This was a code review only. I didn&rsquo;t run the app on a phone or capture its network traffic. The findings apply to version 1.2.15 only, and every new version needs to be checked again.</p>
+
+      <hr>
+      <p class="note">First published on <a href="https://telegra.ph/I-investigated-APK-Qoriqchi-Is-it-spying-on-you-10-21" rel="noopener noreferrer" target="_blank">Telegraph</a>, 21 October 2026.</p>
+      <p><a href="../writing.html">&larr; back to writing</a></p>
+
+    </div>
+  </article>
+</main>
+
+<div class="shell">
+  <div class="stream" id="stream" aria-live="polite"></div>
+  <form class="prompt" autocomplete="off">
+    <label class="sig" for="prompt-input">$</label>
+    <input class="prompt__input" id="prompt-input" name="command" type="text"
+           spellcheck="false" autocapitalize="off" autocorrect="off"
+           aria-label="Terminal command input"
+           placeholder="type `help` and press enter">
+  </form>
+</div>
+
+<footer class="foot">
+  <p class="blk__cmd"><span class="sig">$</span> <b>cat contact.txt</b></p>
+  <ul class="links" id="links">
+    <li><a href="https://github.com/kattabeknorbaev" rel="me noopener noreferrer" target="_blank">github</a></li>
+    <li><a href="https://t.me/NorbayevKattabek" rel="me noopener noreferrer" target="_blank">telegram</a></li>
+    <li><a href="https://t.me/+EwQwbLmhmD0xNzAy" rel="me noopener noreferrer" target="_blank">channel</a></li>
+    <li><a href="https://instagram.com/kattabek_norbayev" rel="me noopener noreferrer" target="_blank">instagram</a></li>
+    <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
+    <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
+  </ul>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

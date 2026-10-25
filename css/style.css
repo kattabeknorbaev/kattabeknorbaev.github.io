@@ -264,7 +264,7 @@ h1, h2, h3 {
 }
 h2 { color: var(--accent); }
 h2::before { content: "##"; color: var(--dim); margin-right: .6ch; }
-h3::before { content: "#";  color: var(--dim); margin-right: .6ch; }
+h3::before { content: "###"; color: var(--dim); margin-right: .6ch; }
 
 hr {
   border: 0;
