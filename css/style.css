@@ -410,6 +410,20 @@ hr {
   color: var(--dim);
 }
 
+/* fingerprints, hashes, anything that must not re-wrap */
+.blk__out pre {
+  overflow-x: auto;
+  padding: .9rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--bg-soft);
+  color: var(--dim);
+  font-size: .8em;
+  line-height: 1.7;
+}
+.blk__out pre::-webkit-scrollbar { height: 6px; }
+.blk__out pre::-webkit-scrollbar-thumb { background: var(--line); border-radius: 3px; }
+
 /* --- live prompt -------------------------------------------------------- */
 .shell {
   width: 100%;

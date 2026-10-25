@@ -337,6 +337,31 @@
       <p>The wider point: security research is overwhelmingly done in English, on English, and the tooling inherits that. Under-resourced language environments get the leftovers.</p>
       <p>Published in the <em>American Journal of Engineering and Life Sciences</em>, 2025.</p>
       <p class="proj__links"><a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">read the paper</a></p>
+
+      <hr>
+
+      <h2>APK Qo&rsquo;riqchi &mdash; a code review</h2>
+      <p>An Android app that deletes APK files and blocks installs from outside the Play Store, promoted here by police channels and popular Telegram groups, published from a personal developer account that was renamed to <em>O&rsquo;zbekiston Respublikasi IIV</em> on 16 October. It&rsquo;s on more than a million phones. Nobody independent had looked at it, so I decompiled the current Play build &mdash; about 3,900 classes &mdash; and read it.</p>
+
+      <p><strong>It does not spy on you.</strong> No network code at all: no servers, no trackers, nowhere to send anything. No access to SMS, contacts, calls, location, camera or microphone. The accessibility service only watches the &ldquo;Install app?&rdquo; screen &mdash; it doesn&rsquo;t read Telegram or your banking apps. The signature checks out as a genuine Play build, untampered.</p>
+
+      <p><strong>Two things it does that you should know.</strong> It deletes <em>every</em> <code>.apk</code> in your Download folder, not only the ones that arrived over Telegram. And it blocks <em>every</em> install from outside the Play Store, not only Telegram files. Both are arguably the point, but neither is obvious from the listing.</p>
+
+      <p><strong>The risk is the permission set, not the code.</strong> The app holds accessibility (it can read any screen), all-files access, the list of every app you have installed, and internet. It doesn&rsquo;t misuse any of them today. But Android doesn&rsquo;t ask again when an app updates, the app can force an update when you open it, and there is no public audit. A future version could read the address bar, build a timeline of which apps you open and when, see whether a VPN is on and which banking or messaging apps you have, and send all of it somewhere &mdash; using permissions you already granted, with no new prompt and no way to know when it happened.</p>
+
+      <p>A critique published earlier claimed older versions sent APK hashes to VirusTotal. Version 1.2.15 has no network code at all, so whatever was true before, it isn&rsquo;t true of this build.</p>
+
+      <p>My advice: don&rsquo;t install it. Though the underlying idea &mdash; protecting people who can&rsquo;t easily spot a scam APK &mdash; is a good one, if it&rsquo;s taken seriously from here.</p>
+
+      <pre>Package:              com.baxtiyorov.security
+Version:              1.2.15 (versionCode 40)
+Base APK SHA-256:     ae0bd07afbcdf5f98b1465b45ba3e24165fc39b97f0370681701226cc10eded5
+Signing cert SHA-256: 1bb794a154ed8261bb9d30973803d05751823efb6a6d6c1a4df51248d94d552b
+Play stamp SHA-256:   3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d</pre>
+
+      <p class="note">This was a code review only. I didn&rsquo;t run the app on a phone or capture its network traffic. The findings apply to version 1.2.15 only, and every new version needs checking again.</p>
+
+      <p class="proj__links"><a href="https://telegra.ph/I-investigated-APK-Qoriqchi-Is-it-spying-on-you-10-21" rel="noopener noreferrer" target="_blank">read the full write-up</a></p>
     </div>
   </section>
 
