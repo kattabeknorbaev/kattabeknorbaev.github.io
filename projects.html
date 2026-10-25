@@ -91,6 +91,34 @@
         <p class="proj__links"><a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">oqoo.ai</a></p>
       </li>
 
+
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2025</span>
+          <h2 class="proj__name">clauso</h2>
+          <span class="proj__role">founder</span>
+          <span class="proj__badge"><span class="todo">status?</span></span>
+        </div>
+        <p class="proj__desc">Terms of service, rulesets and policies are written to be agreed to, not read. Clauso runs them through NLP and structured reasoning to surface what&rsquo;s actually implied &mdash; who holds decision authority, what you&rsquo;ve assumed by signing, where your risk sits &mdash; and lays it out as cards a non-lawyer can follow.</p>
+        <ul class="proj__tags">
+          <li>nlp</li>
+          <li>full-stack</li>
+          <li>governance</li>
+        </ul>
+        <p class="proj__links"><a href="#"><span class="todo">link?</span></a></p>
+      </li>
+
+    </ol>
+  </section>
+
+  <section class="blk">
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/uzbek-nlp</b></p>
+    <div class="blk__out">
+      <p class="note">Open-source infrastructure for Uzbek, built with <a href="https://github.com/javohirmat" rel="noopener noreferrer" target="_blank">Javohir Matniyazov</a>. An analyser, a corpus and a benchmark &mdash; roughly the three things I spent a year <a href="writing/no-benchmark-for-uzbek.html">complaining did not exist</a>.</p>
+    </div>
+    <ol class="proj" style="margin-top:1.5rem">
+
       <li class="proj__item">
         <div class="proj__head">
           <span class="proj__year">2026</span>
@@ -112,21 +140,45 @@
         </p>
       </li>
 
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2026</span>
+          <h2 class="proj__name"><a href="https://github.com/javohirmat/uzbek-legal-corpus" rel="noopener noreferrer" target="_blank">uzbek-legal-corpus</a></h2>
+          <span class="proj__badge">dataset</span>
+        </div>
+        <p class="proj__desc">The Constitution, twenty codes and four major laws of Uzbekistan &mdash; 25 texts, 7,368 articles, 971,000 words &mdash; cleaned, audited and made machine-readable in Uzbek Latin script, from the official lex.uz database. Plain text plus article-level JSONL, with a manifest carrying each file&rsquo;s official title, lex.uz document id, adoption date and SHA-256 so you can prove what you trained on.</p>
+        <p class="proj__desc">Built for RAG and LLM work on Uzbek legal text, where the alternative is scraping a government portal yourself and hoping. Data is CC0, code is MIT, and it&rsquo;s a dated snapshot rather than a live mirror &mdash; lex.uz stays the authority. Released by Tomaris AI.</p>
+        <ul class="proj__tags">
+          <li>dataset</li>
+          <li>legal-nlp</li>
+          <li>rag</li>
+          <li>jsonl</li>
+          <li>cc0</li>
+        </ul>
+        <p class="proj__links">
+          <a href="https://github.com/javohirmat/uzbek-legal-corpus" rel="noopener noreferrer" target="_blank">source</a>
+          <a href="https://huggingface.co/datasets/javohirmat/uzbek-legal-corpus" rel="noopener noreferrer" target="_blank">hugging face</a>
+        </p>
+      </li>
 
       <li class="proj__item">
         <div class="proj__head">
-          <span class="proj__year">2025</span>
-          <h2 class="proj__name">clauso</h2>
-          <span class="proj__role">founder</span>
-          <span class="proj__badge"><span class="todo">status?</span></span>
+          <span class="proj__year">2026</span>
+          <h2 class="proj__name"><a href="https://github.com/javohirmat/UzGenBench" rel="noopener noreferrer" target="_blank">UzGenBench</a></h2>
+          <span class="proj__badge">benchmark</span>
         </div>
-        <p class="proj__desc">Terms of service, rulesets and policies are written to be agreed to, not read. Clauso runs them through NLP and structured reasoning to surface what&rsquo;s actually implied &mdash; who holds decision authority, what you&rsquo;ve assumed by signing, where your risk sits &mdash; and lays it out as cards a non-lawyer can follow.</p>
+        <p class="proj__desc">An open-ended benchmark for Uzbek. No multiple choice &mdash; the model has to write the answer. 336 items across three tracks: 162 competitive-programming tasks graded by actually running hidden tests, 74 maths and logic problems scored on the final answer, and 100 safety prompts that measure refusal accuracy and over-refusal separately, because a model that refuses everything is not safe, it&rsquo;s useless.</p>
+        <p class="proj__desc">v0.1, and the card says to treat the safety numbers as preliminary. Data sits behind a request-access gate on Hugging Face; licence is CC BY-NC for research evaluation.</p>
         <ul class="proj__tags">
-          <li>nlp</li>
-          <li>full-stack</li>
-          <li>governance</li>
+          <li>benchmark</li>
+          <li>evals</li>
+          <li>safety</li>
+          <li>code-gen</li>
         </ul>
-        <p class="proj__links"><a href="#"><span class="todo">link?</span></a></p>
+        <p class="proj__links">
+          <a href="https://github.com/javohirmat/UzGenBench" rel="noopener noreferrer" target="_blank">source</a>
+          <a href="https://huggingface.co/datasets/javohirmat/UzGenBench" rel="noopener noreferrer" target="_blank">dataset</a>
+        </p>
       </li>
 
     </ol>
