@@ -54,14 +54,14 @@
     <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/current</b></p>
     <ol class="proj">
 
-      <li class="proj__item">
+      <li class="proj__item" id="tomaris">
         <div class="proj__head">
           <span class="proj__year">2026</span>
           <h2 class="proj__name"><a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">tomaris.ai</a></h2>
           <span class="proj__role">co-founder &amp; lead engineer</span>
           <span class="proj__badge proj__badge--live">live</span>
         </div>
-        <p class="proj__desc">AI platform for the Uzbek language. I collected and cleaned the data, fine-tuned the model on rented GPUs, and built the rest: inference, RAG, auth, API, web app. I also set up evals for accuracy and speed so we can actually see if a change made it better. It only answers from documents the client approved, and if it can’t answer, it hands the chat to a human operator with the conversation attached. Around 1,000 users so far.</p>
+        <p class="proj__desc">AI platform for the Uzbek language. I collected and cleaned the data, fine-tuned the model on rented GPUs, and built the rest: inference, RAG, auth, API, web app. I also set up evals for accuracy and speed so we can actually see if a change made it better. It only answers from documents the client approved, and if it can’t answer, it hands the chat to a human operator with the conversation attached. Around 1,000 users so far. We got invited to pitch it at IT Park, United Ventures and Imkon Ventures.</p>
         <ul class="proj__tags">
           <li>llm</li>
           <li>fine-tuning</li>
@@ -76,7 +76,7 @@
         </p>
       </li>
 
-      <li class="proj__item">
+      <li class="proj__item" id="aizen">
         <div class="proj__head">
           <span class="proj__year">2026</span>
           <h2 class="proj__name"><a href="https://aizen.tomaris.ai" rel="noopener noreferrer" target="_blank">aizen</a></h2>
@@ -124,7 +124,7 @@
     </div>
     <ol class="proj" style="margin-top:1.5rem">
 
-      <li class="proj__item">
+      <li class="proj__item" id="uzblimp">
         <div class="proj__head">
           <span class="proj__year">2026</span>
           <h2 class="proj__name"><a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP</a></h2>
@@ -133,6 +133,7 @@
         </div>
         <p class="proj__desc">A benchmark of 2,400 minimal pairs for Uzbek. A minimal pair is two sentences that are exactly the same except one small change makes one of them ungrammatical, and a model passes if it gives the right one a higher probability. 16 grammar topics with 150 pairs each. Twelve follow TurBLiMP (the Turkish one), four we designed ourselves. The sentences come from real Uzbek text (books, Wikipedia and legal codes), and five other native speakers checked a sample of 320 pairs and agreed 99.2% of the time.</p>
         <p class="proj__desc">Every pair exists in three alphabets: current Latin, Cyrillic and the reformed Latin from the 2026 law. We tested 43 open models up to 36B parameters and 10 chat models like GPT, Claude and Gemini. Models trained on only one alphabet drop 5 to 48 points on the other one. And when a model doesn’t know the grammar, its choices just follow token count and familiar spelling, sometimes below chance, so the pair ends up measuring spelling instead of grammar. 31 pages.</p>
+        <p class="proj__desc">Supervised by Russell Scheinberg (Portland State University), and endorsed by Jaap Jumelet (University of Groningen), Sherzod Hakimov and a few Uzbek linguistics professors.</p>
         <ul class="proj__tags">
           <li>benchmark</li>
           <li>linguistics</li>
@@ -363,7 +364,7 @@
     <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/research</b></p>
     <div class="blk__out">
       <ul class="posts">
-        <li><time>2026</time><span><a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP: A Benchmark of Linguistic Minimal Pairs for Uzbek in Three Alphabets</a> &middot; arXiv, first author, with Javohir Matniyozov</span></li>
+        <li><time>2026</time><span><a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP: A Benchmark of Linguistic Minimal Pairs for Uzbek in Three Alphabets</a> &middot; arXiv, first author, with Javohir Matniyozov, supervised by Russell Scheinberg</span></li>
         <li><time>2026</time><span><a href="writing/apk-qoriqchi.html">Is &ldquo;APK Qo&rsquo;riqchi&rdquo; spying on you?</a> &middot; code review of an app on 1M+ phones</span></li>
         <li><time>2025</time><span><a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">AI phishing detection for Uzbek Telegram users</a> &middot; AJEL, lead author</span></li>
       </ul>

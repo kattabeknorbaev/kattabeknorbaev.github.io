@@ -44,6 +44,19 @@
 
 <main id="main">
 
+  <section class="blk" id="mail">
+    <p class="blk__cmd"><span class="sig">$</span> <b data-type>mail</b></p>
+    <div class="blk__out">
+      <p class="mail__head"><span id="mail-login">Welcome.</span><span id="mail-count">You have 3 new messages.</span></p>
+      <ol class="mail__list">
+        <li data-msg="uzblimp"><a href="projects.html#uzblimp"><span class="mail__flag" title="new">N</span><span class="mail__n">1</span><span class="mail__from">arxiv</span><span class="mail__subj">my paper is out, UzBLiMP (first author)</span></a></li>
+        <li data-msg="apk"><a href="writing/apk-qoriqchi.html"><span class="mail__flag" title="new">N</span><span class="mail__n">2</span><span class="mail__from">telegraph</span><span class="mail__subj">I reverse-engineered an app that’s on 1M+ phones</span></a></li>
+        <li data-msg="aizen"><a href="projects.html#aizen"><span class="mail__flag" title="new">N</span><span class="mail__n">3</span><span class="mail__from">tomaris</span><span class="mail__subj">we’re building counter-drone detection</span></a></li>
+      </ol>
+      <p class="mail__hint">Click one, or type its number in the prompt at the bottom.</p>
+    </div>
+  </section>
+
   <section class="blk">
     <p class="blk__cmd"><span class="sig">$</span> <b data-type>whoami</b></p>
     <div class="blk__out">
@@ -51,7 +64,7 @@
 
       <p>I’m 17, from Samarkand. I’m on a gap year in Tashkent right now, and most of it goes into building stuff.</p>
 
-      <p>The main thing is <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a>. I co-founded it and I lead the engineering. It’s an AI platform for the Uzbek language. I collected and cleaned the training data myself, fine-tuned the model on rented GPUs, and built everything around it: the API, RAG, auth and the web app. Around a thousand people have used it so far. Inside Tomaris we’re also building <a href="https://aizen.tomaris.ai" rel="noopener noreferrer" target="_blank">Aizen</a>, which is counter-drone detection trained on real footage instead of renders.</p>
+      <p>The main thing is <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a>. I co-founded it and I lead the engineering. It’s an AI platform for the Uzbek language. I collected and cleaned the training data myself, fine-tuned the model on rented GPUs, and built everything around it: the API, RAG, auth and the web app. Around a thousand people have used it so far, and we got invited to pitch it at IT Park, United Ventures and Imkon Ventures. Inside Tomaris we’re also building <a href="https://aizen.tomaris.ai" rel="noopener noreferrer" target="_blank">Aizen</a>, which is counter-drone detection trained on real footage instead of renders.</p>
 
       <p>I’m also first author on a new paper, <a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP</a>. It tests whether language models actually know Uzbek grammar, in all three alphabets we write in. I did it with Javohir Matniyozov, same person I build the rest of our Uzbek NLP stuff with.</p>
 

@@ -119,6 +119,103 @@
 
   typeIntro();
 
+  /* --- 2b. the mailbox on the home page ---------------------------------- */
+  /* Three highlights, laid out like a mail client. Each one is marked N until
+     you open it, so there's a small reason to click all three. The "last
+     login" line is your previous visit, kept only in your own browser. */
+
+  function initMail() {
+    var list = document.querySelector('.mail__list');
+    if (!list) return null;
+
+    var items = Array.prototype.slice.call(list.querySelectorAll('li[data-msg]'));
+    var read = [];
+    try { read = JSON.parse(localStorage.getItem('kb2:read') || '[]'); } catch (e) { read = []; }
+
+    function paint() {
+      var unread = 0;
+      items.forEach(function (li) {
+        var isRead = read.indexOf(li.dataset.msg) > -1;
+        li.classList.toggle('is-read', isRead);
+        if (!isRead) unread++;
+      });
+      var count = document.getElementById('mail-count');
+      if (count) {
+        count.textContent = unread
+          ? 'You have ' + unread + ' new message' + (unread === 1 ? '' : 's') + '.'
+          : 'No new messages. You read all of them, respect.';
+      }
+    }
+
+    function markRead(id) {
+      if (read.indexOf(id) === -1) read.push(id);
+      store.set('kb2:read', JSON.stringify(read));
+      paint();
+    }
+
+    items.forEach(function (li) {
+      var a = li.querySelector('a');
+      if (a) a.addEventListener('click', function () { markRead(li.dataset.msg); });
+    });
+
+    /* one "last login" per session, so a reload doesn't say "a second ago" */
+    var login = document.getElementById('mail-login');
+    if (login) {
+      var line = null;
+      try {
+        line = sessionStorage.getItem('kb2:login');
+        if (line === null) {
+          var last = localStorage.getItem('kb2:lastvisit');
+          line = last
+            ? 'Last login: ' + new Date(last).toLocaleString('en-GB', {
+                weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'
+              })
+            : 'First login. Welcome.';
+          sessionStorage.setItem('kb2:login', line);
+          localStorage.setItem('kb2:lastvisit', new Date().toISOString());
+        }
+      } catch (e) { line = 'Welcome.'; }
+      login.textContent = line;
+    }
+
+    paint();
+
+    return {
+      count: items.length,
+      open: function (n) {
+        var li = items[n - 1];
+        if (!li) return false;
+        markRead(li.dataset.msg);
+        location.href = li.querySelector('a').getAttribute('href');
+        return true;
+      },
+      scrollTo: function () {
+        var box = document.getElementById('mail');
+        if (box) box.scrollIntoView({ block: 'start', behavior: reduced ? 'auto' : 'smooth' });
+      }
+    };
+  }
+
+  var mailbox = initMail();
+
+  /* Landing on page.html#something: the smooth-scroll animation aims at where
+     the target was before the web font swapped in, the text above reflows, and
+     the target ends up off screen. Re-align instantly once fonts and the page
+     are ready, unless the visitor has already started scrolling themselves. */
+  if (location.hash.length > 1) {
+    var touched = false;
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) {
+      window.addEventListener(ev, function () { touched = true; }, { once: true, passive: true });
+    });
+    var realign = function () {
+      if (touched) return;
+      var target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (target) target.scrollIntoView({ block: 'start', behavior: 'instant' });
+    };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(realign);
+    window.addEventListener('load', realign);
+  }
+
   /* --- 3. the live prompt ----------------------------------------------- */
 
   var form = document.querySelector('.prompt');
@@ -202,7 +299,7 @@
         { label: 'now',      href: prefix + 'now.html',      note: 'what I am up to' },
         { label: 'home',     href: prefix + 'index.html',    note: 'back to the start' }
       ]);
-      say('also: book, paper, whoami, contact, ls, theme, crt, date, neofetch, clear', 'dim');
+      say('also: mail, book, paper, whoami, contact, ls, theme, crt, date, neofetch, clear', 'dim');
       say('tab completes, up/down walks your history. a few commands are not listed.', 'dim');
     },
 
@@ -269,6 +366,16 @@
         { label: 'arxiv', href: 'https://arxiv.org/abs/2612.01807', note: 'the paper' },
         { label: 'code', href: 'https://github.com/kattabeknorbaev/uzblimp', note: 'code and data' }
       ]);
+    },
+
+    mail: function () {
+      if (!mailbox) {
+        say('the mailbox is on the home page.', 'dim');
+        go('home');
+        return;
+      }
+      mailbox.scrollTo();
+      say('scrolled up to it. type 1, 2 or 3 to open one.', 'dim');
     },
 
     /* --- easter eggs --- */
@@ -342,6 +449,13 @@
   COMMANDS.hi = COMMANDS.hey = COMMANDS.hello;
   COMMANDS.music = COMMANDS.song = COMMANDS.wrapped = COMMANDS.spotify = COMMANDS.play;
   COMMANDS.arxiv = COMMANDS.uzblimp = COMMANDS.research = COMMANDS.paper;
+  COMMANDS.inbox = COMMANDS.mail;
+  ['1', '2', '3'].forEach(function (n) {
+    COMMANDS[n] = function () {
+      if (mailbox && mailbox.open(Number(n))) { say('opening message ' + n + ' ...', 'dim'); return; }
+      say('no message ' + n + ' here. the mailbox is on the home page, type `home`.', 'err');
+    };
+  });
 
   var NAMES = Object.keys(COMMANDS).sort();
 

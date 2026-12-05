@@ -356,6 +356,44 @@ hr {
 .proj__links a::before { content: "\2192"; color: var(--accent); margin-right: .6ch; }
 .proj__links a:hover { color: var(--accent); }
 
+/* --- the mailbox hook on the home page ----------------------------------- */
+/* Laid out like a terminal mail client: flag, number, sender, subject. The
+   selection bar inverts on hover, the way mutt highlights the current line. */
+.mail__head #mail-login { display: block; color: var(--dim); }
+.mail__list { display: grid; gap: .1rem; margin-top: .9rem; }
+.mail__list a {
+  display: grid;
+  grid-template-columns: 1.5ch 2ch 9ch 1fr;
+  gap: 0 1.2ch;
+  align-items: baseline;
+  margin: 0 -.6rem;
+  padding: .25rem .6rem;
+  border: 0;
+  border-radius: 2px;
+  color: var(--text);
+}
+.mail__list a:hover,
+.mail__list a:focus-visible { background: var(--accent); outline: 0; }
+.mail__list a:hover span,
+.mail__list a:focus-visible span { color: var(--bg); }
+.mail__flag { color: var(--accent); font-weight: 500; }
+.mail__n, .mail__from { color: var(--dim); }
+.mail__list li.is-read .mail__flag { visibility: hidden; }
+.mail__list li.is-read .mail__subj { color: var(--dim); }
+.mail__hint { color: var(--dim); font-size: .9em; }
+
+@media (max-width: 34rem) {
+  .mail__list a { grid-template-columns: 1.5ch 2ch 1fr; }
+  .mail__from { display: none; }
+}
+
+/* landing on a project from a link lights it up */
+.proj__item { scroll-margin-top: 1.5rem; }
+.proj__item:target {
+  border-left-color: var(--accent);
+  background: linear-gradient(to right, var(--accent-dim), transparent 70%);
+}
+
 /* --- writing index ------------------------------------------------------ */
 .posts { display: grid; gap: 1rem; }
 .posts li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5ch; }
