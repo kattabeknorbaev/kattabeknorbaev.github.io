@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="amber" data-crt="on">
+<html lang="en" data-theme="green" data-crt="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,14 +21,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../css/style.css">
-<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb2:theme'),c=localStorage.getItem('kb2:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
 </head>
 
 <body data-since="2026">
 <a class="skip" href="#main">skip to content</a>
 
 <header class="bar">
-  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/writing$</span></a>
+  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">cs-ai</span><span class="bar__path">:~/writing$</span></a>
   <nav class="bar__nav" aria-label="Primary">
     <a href="../about.html">about</a>
     <a href="../projects.html">projects</a>
@@ -36,8 +36,8 @@
     <a href="../now.html">now</a>
   </nav>
   <div class="bar__tools">
-    <button class="tool" type="button" data-toggle="theme">amber</button>
-    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+    <button class="tool" type="button" data-toggle="theme">green</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="false" aria-label="Toggle scanlines">crt</button>
   </div>
 </header>
 
@@ -49,29 +49,28 @@
       <h1>There is no benchmark for Uzbek</h1>
       <p class="note"><time datetime="2026-03-14">14 March 2026</time></p>
 
-      <p>Fine-tuning is the part people ask about. It&rsquo;s maybe a tenth of the work.</p>
+      <p>Everyone asks about fine-tuning. Honestly that’s like a tenth of the work.</p>
 
-      <p>Most of building <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a> has been data. Uzbek text on the internet arrives in two alphabets, with orthography that varies by decade and by region, and a meaningful share of what looks like Uzbek is machine-translated Russian. That last category is the dangerous one. It reads fluently, it passes a quick skim, and it teaches the model a version of the language nobody actually speaks. Bad data that looks bad is an inconvenience. Bad data that looks good is a problem you find six weeks later.</p>
+      <p>Most of building <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a> has been data. Uzbek on the internet comes in two alphabets, the spelling changes depending on when and where it was written, and a lot of what looks like Uzbek is actually machine-translated Russian. That last one is the worst. It reads fine, it passes a quick look, and it teaches the model a kind of Uzbek nobody actually speaks. Bad data that looks bad is easy to throw out. Bad data that looks good, you find out about six weeks later.</p>
 
-      <p>Then you rent GPUs, and you feel every hour of it in a way you don&rsquo;t when someone else is paying for compute. It makes you disciplined about what you try. I don&rsquo;t think that&rsquo;s been bad for the work.</p>
+      <p>Then there’s the GPUs. When you’re renting them yourself you feel every hour, so you get pretty careful about what you actually try.</p>
 
-      <p>But the genuinely hard part isn&rsquo;t training. It&rsquo;s knowing whether what came out is any good.</p>
+      <p>But the hardest part isn’t training. It’s knowing if what came out is any good.</p>
 
-      <p>If you build in English you reach for a benchmark. There are dozens, they&rsquo;re contested, people argue about whether they measure anything real &mdash; and all of that arguing is a luxury. It means a shared definition of correct exists to disagree with.</p>
+      <p>In English you just pick a benchmark. There are tons of them and people argue about whether they mean anything, but at least there’s something everyone agrees to argue about.</p>
 
-      <p>For Uzbek there isn&rsquo;t one worth using. So you write your own evaluation set. Which means you are choosing the questions, choosing the right answers, and then grading yourself against your own answer key. That is circular, and I think you have to say so out loud rather than quietly reporting the number it produces.</p>
+      <p>For Uzbek there’s nothing I’d actually trust. So you make your own test set. Which means you pick the questions, you pick the right answers, and then you grade yourself with your own answer key. That’s circular, and I think you should just say that out loud instead of posting the number like it means something.</p>
 
-      <p>What we do instead is lean on real usage. The model answers only from documents a customer&rsquo;s own team has approved, so there is a ground truth sitting right there. When it can&rsquo;t answer, a human operator takes the thread &mdash; and that handoff is also a label. Every escalation is a recorded instance of the model being wrong, or at least not confident enough to be right, annotated by someone who knew the correct answer. Accuracy and latency get measured against that, not against a benchmark I wrote for myself.</p>
+      <p>What we do instead is use real usage. The model only answers from documents the client approved, so the right answer is already sitting there. When it can’t answer, a human operator takes over, and every time that happens it’s basically a labelled example of where the model wasn’t good enough. We measure accuracy and speed on that, not on a test I wrote myself.</p>
 
-      <p>It&rsquo;s slower than a leaderboard and considerably less satisfying to put in a deck. It has the advantage of being true.</p>
+      <p>It’s slower than a leaderboard and it looks way worse in a pitch deck. But it’s real.</p>
 
-      <p>People say &ldquo;low-resource&rdquo; as though it means few speakers. There are something like 35 million Uzbek speakers. What&rsquo;s missing isn&rsquo;t people, it&rsquo;s the scaffolding &mdash; the corpora, the benchmarks, the tokenisers that don&rsquo;t mangle the morphology, the decade of published work everyone building in English gets to stand on without noticing it&rsquo;s there.</p>
-
-      <p>So you build the scaffolding first, and you do it without the thing you&rsquo;re building. That&rsquo;s the whole job, really.</p>
+      <p>People hear “low-resource language” and think it means not many speakers. Uzbek has more than 30 million. What’s missing is everything around it: datasets, benchmarks, tokenizers that don’t break the word endings, and the years of research that English just gets for free.</p>
 
       <hr>
 
-      <p class="note"><strong>Addendum, October 2026.</strong> Since writing this I&rsquo;ve been building one. <a href="https://github.com/javohirmat/UzGenBench" rel="noopener noreferrer" target="_blank">UzGenBench</a> is an open-ended Uzbek benchmark &mdash; 336 items across code, maths and logic, and safety &mdash; put together with Javohir Matniyazov, alongside <a href="https://github.com/javohirmat/uzmorph" rel="noopener noreferrer" target="_blank">uzmorph</a> and <a href="https://github.com/javohirmat/uzbek-legal-corpus" rel="noopener noreferrer" target="_blank">uzbek-legal-corpus</a>. It&rsquo;s v0.1, and everything above about grading yourself against your own answer key still applies to it.</p>
+      <p class="note"><strong>Update, December 2026.</strong> We ended up building some of this. <a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP</a> (my paper, first author, on arXiv) tests whether models know Uzbek grammar with 2,400 minimal pairs in all three alphabets, and five other native speakers checked a sample of it so we’re not only grading ourselves. <a href="https://github.com/javohirmat/UzGenBench" rel="noopener noreferrer" target="_blank">UzGenBench</a> tests open-ended answers, and everything above about writing your own answer key still applies to that one. Both with Javohir Matniyozov, along with <a href="https://github.com/javohirmat/uzmorph" rel="noopener noreferrer" target="_blank">uzmorph</a> and <a href="https://github.com/javohirmat/uzbek-legal-corpus" rel="noopener noreferrer" target="_blank">uzbek-legal-corpus</a>.</p>
+
       <p><a href="../writing.html">&larr; back to writing</a></p>
 
     </div>
@@ -99,7 +98,7 @@
     <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
     <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
   </ul>
-  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; plain html &middot; &copy; 2026 Kattabek Norbaev</p>
 </footer>
 
 <script src="../js/main.js"></script>

@@ -1,6 +1,6 @@
 # kattabeknorbaev.github.io
 
-My personal site. Terminal / phosphor theme, hand-written HTML + CSS + one JS
+My personal site. Terminal / phosphor theme, plain HTML + CSS + one JS
 file. No framework, no build step, no dependencies, no trackers.
 
 Live at <https://kattabeknorbaev.github.io>.
@@ -53,9 +53,11 @@ Everything is driven by custom properties at the top of `css/style.css`:
 --accent: #ffb000;  /* amber phosphor        */
 ```
 
-Change `--accent` and the whole site follows. The green variant is a few lines
-below under `:root[data-theme="green"]`; visitors switch with the `amber`
-button and the choice is remembered in `localStorage`.
+New visitors get green with the CRT effect off; that's set by `data-theme` and
+`data-crt` on each page's `<html>` tag. The amber palette is the base in `:root`,
+and green overrides it under `:root[data-theme="green"]`. Visitors switch with
+the button in the header, and the choice is remembered in `localStorage` under
+`kb2:theme` and `kb2:crt`.
 
 ## The prompt
 
@@ -80,8 +82,8 @@ invisible: scanlines over everything, a phosphor bloom on the text
 All of it lives under `:root[data-crt="on"]` in `css/style.css`; the flicker is
 disabled for anyone with reduced-motion on.
 
-To ship with it off by default, change `data-crt="on"` to `"off"` in each
-`<html>` tag.
+It's off by default. To turn it on for everyone, change `data-crt="off"` to
+`"on"` in each `<html>` tag.
 
 ## Accessibility & fallbacks
 

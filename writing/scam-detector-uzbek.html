@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="amber" data-crt="on">
+<html lang="en" data-theme="green" data-crt="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,14 +21,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../css/style.css">
-<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb2:theme'),c=localStorage.getItem('kb2:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
 </head>
 
 <body data-since="2026">
 <a class="skip" href="#main">skip to content</a>
 
 <header class="bar">
-  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/writing$</span></a>
+  <a class="bar__id" href="../index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">cs-ai</span><span class="bar__path">:~/writing$</span></a>
   <nav class="bar__nav" aria-label="Primary">
     <a href="../about.html">about</a>
     <a href="../projects.html">projects</a>
@@ -36,8 +36,8 @@
     <a href="../now.html">now</a>
   </nav>
   <div class="bar__tools">
-    <button class="tool" type="button" data-toggle="theme">amber</button>
-    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+    <button class="tool" type="button" data-toggle="theme">green</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="false" aria-label="Toggle scanlines">crt</button>
   </div>
 </header>
 
@@ -46,28 +46,28 @@
     <p class="blk__cmd"><span class="sig">$</span> <b>cat writing/scam-detector-uzbek.md</b></p>
     <div class="blk__out post">
 
-      <h1>Your scam detector doesn&rsquo;t speak Uzbek</h1>
+      <h1>Your scam detector doesn’t speak Uzbek</h1>
       <p class="note"><time datetime="2025-06-11">11 June 2025</time></p>
 
-      <p>I read about a thousand phishing messages to write a paper. Nearly all of them were aimed at Uzbek Telegram users, and nearly none of them would have tripped a filter trained on English.</p>
+      <p>I read about a thousand phishing messages for a paper. Almost all of them were aimed at Uzbek Telegram users, and almost none of them would get caught by a filter trained on English.</p>
 
-      <p>The obvious reason is homoglyphs. Cyrillic <code>&#1072;</code> and Latin <code>a</code> are different characters that render identically, so a scammer can spell a bank&rsquo;s name in a way that looks correct to a person and matches nothing to a machine. That trick works everywhere, but it works better here. Uzbek moves between Latin and Cyrillic constantly &mdash; a message mixing both scripts looks completely ordinary in Tashkent and looks like tampering almost anywhere else. The signal that would give it away somewhere else is just background noise here.</p>
+      <p>The first reason is homoglyphs. Cyrillic <code>&#1072;</code> and Latin <code>a</code> are different characters but they look exactly the same, so a scammer can write a bank’s name in a way that looks right to you but doesn’t match anything for a computer. That works everywhere, but it works even better here, because people in Uzbekistan mix Latin and Cyrillic all the time. A message with both alphabets in it looks completely normal in Tashkent. Somewhere else it would look suspicious right away.</p>
 
-      <p>The less obvious reason is that urgency doesn&rsquo;t translate.</p>
+      <p>The second reason is that the urgency is different.</p>
 
-      <p>English-language phishing has a register you can recognise from across the room. ACT NOW. Your account will be suspended. Click within 24 hours. Filters learn that register, and they learn it well.</p>
+      <p>English scams kind of scream at you. ACT NOW. Your account will be suspended. Click within 24 hours. Filters are pretty good at catching that.</p>
 
-      <p>The Uzbek messages I read mostly didn&rsquo;t shout. They invoked obligation. A relative who needs something. A document that came from the mahalla. A request from someone older than you, phrased the way such requests are actually phrased. The pressure is real and it is heavy, but it isn&rsquo;t loud &mdash; and a model trained to listen for shouting hears an ordinary afternoon.</p>
+      <p>Most of the Uzbek ones I read didn’t scream. They used obligation. A relative who needs help. A document from the mahalla. A request from someone older than you, worded exactly the way those requests actually get worded here. The pressure is real, it’s just quiet, and a model trained on loud scams doesn’t notice it.</p>
 
-      <p>I started paying attention to this because of one message in particular. A classmate&rsquo;s father was about to send $200 to an account on Telegram. I showed him the verification badge was drawn on, not real, and he deleted it. He wasn&rsquo;t careless and he isn&rsquo;t naive. The message was well made, and it was made for him.</p>
+      <p>I got into this because of one message. My classmate’s dad was about to send $200 to a Telegram account. I showed him the verification badge was fake and he deleted it. He’s not careless or dumb. The message was just made really well, for people like him.</p>
 
-      <p>What came out of the reading was a model that reaches 97.5% accuracy on that sample. I want to be honest about what that number is worth: I assembled the dataset myself, which means I also decided what counted as a scam, which makes 97.5% a much softer claim than it sounds. It is a real result on a small, self-defined problem. It is not a solved problem.</p>
+      <p>The model I built gets 97.5% on my dataset. To be honest about that number though: I built the dataset myself, so I also decided what counts as a scam, which makes 97.5% way less impressive than it sounds. It’s a real result on a small problem I defined myself. It doesn’t mean the problem is solved.</p>
 
-      <p>The part I keep coming back to is more structural. Security research is done in English, on English, by people whose threat model was built in English. Every layer above that inherits the assumption. When the tooling finally reaches a place like this, it arrives already wrong in ways nobody upstream can see, because the failure is invisible unless you speak the language it fails in.</p>
+      <p>The bigger thing is that most security research is done in English, on English. So when the tools finally get here, they’re already wrong in ways nobody notices, because you’d only notice if you speak the language.</p>
 
-      <p>That&rsquo;s not a gap anyone else is going to close. It isn&rsquo;t neglect exactly &mdash; you can&rsquo;t notice a blind spot from inside it. But it does mean the work has to be done here, by people who can read the messages.</p>
+      <p>Nobody else is going to fix that for us.</p>
 
-      <p>The paper is <a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">here</a> if you want the method.</p>
+      <p>The paper is <a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">here</a> if you want the details.</p>
 
       <hr>
       <p><a href="../writing.html">&larr; back to writing</a></p>
@@ -97,7 +97,7 @@
     <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
     <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
   </ul>
-  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; plain html &middot; &copy; 2026 Kattabek Norbaev</p>
 </footer>
 
 <script src="../js/main.js"></script>

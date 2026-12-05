@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="en" data-theme="amber" data-crt="on">
+<html lang="en" data-theme="green" data-crt="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Projects — Kattabek Norbaev</title>
-<meta name="description" content="Tomaris, Oqoo, Clauso, Conceptaa, BrailleBridge, Himoya, EduCam — what I've built and why.">
+<meta name="description" content="Tomaris, Aizen, Oqoo, UzBLiMP, uzmorph, BrailleBridge, Himoya and the rest. Stuff I have built.">
 <meta name="author" content="Kattabek Norbaev">
 <link rel="canonical" href="https://kattabeknorbaev.github.io/projects.html">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kattabeknorbaev.github.io/projects.html">
 <meta property="og:title" content="Projects — Kattabek Norbaev">
-<meta property="og:description" content="Tomaris, Oqoo, Clauso, Conceptaa, BrailleBridge, Himoya, EduCam — what I've built and why.">
+<meta property="og:description" content="Tomaris, Aizen, Oqoo, UzBLiMP, uzmorph, BrailleBridge, Himoya and the rest.">
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -20,14 +20,14 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="css/style.css">
-<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb2:theme'),c=localStorage.getItem('kb2:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
 </head>
 
 <body data-since="2026">
 <a class="skip" href="#main">skip to content</a>
 
 <header class="bar">
-  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~/projects$</span></a>
+  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">cs-ai</span><span class="bar__path">:~/projects$</span></a>
   <nav class="bar__nav" aria-label="Primary">
     <a href="about.html">about</a>
     <a href="projects.html" aria-current="page">projects</a>
@@ -35,8 +35,8 @@
     <a href="now.html">now</a>
   </nav>
   <div class="bar__tools">
-    <button class="tool" type="button" data-toggle="theme">amber</button>
-    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+    <button class="tool" type="button" data-toggle="theme">green</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="false" aria-label="Toggle scanlines">crt</button>
   </div>
 </header>
 
@@ -45,8 +45,8 @@
   <section class="blk">
     <p class="blk__cmd"><span class="sig">$</span> <b>ls -la ~/projects</b></p>
     <div class="blk__out">
-      <h1>What I&rsquo;ve built.</h1>
-      <p>Not a portfolio so much as a record. Nearly all of it started as a problem someone I know actually had. About 35,000 people across 15 countries have used one of these.</p>
+      <h1>Stuff I’ve built.</h1>
+      <p>Most of it started because someone I know had a problem. Most of it worked. One thing really didn’t.</p>
     </div>
   </section>
 
@@ -61,7 +61,7 @@
           <span class="proj__role">co-founder &amp; lead engineer</span>
           <span class="proj__badge proj__badge--live">live</span>
         </div>
-        <p class="proj__desc">An AI platform for the Uzbek language. I collected and cleaned the training data, fine-tuned the model on rented GPUs, and built everything around it &mdash; inference pipeline, RAG, auth, API, web app &mdash; then set up evaluations for accuracy and latency so quality moves on evidence rather than vibes. It answers only from documents the customer&rsquo;s team has approved and hands off to a named operator, with the thread attached, when it shouldn&rsquo;t answer. ~1,000 users since launch. Currently raising.</p>
+        <p class="proj__desc">AI platform for the Uzbek language. I collected and cleaned the data, fine-tuned the model on rented GPUs, and built the rest: inference, RAG, auth, API, web app. I also set up evals for accuracy and speed so we can actually see if a change made it better. It only answers from documents the client approved, and if it can’t answer, it hands the chat to a human operator with the conversation attached. Around 1,000 users so far.</p>
         <ul class="proj__tags">
           <li>llm</li>
           <li>fine-tuning</li>
@@ -79,22 +79,40 @@
       <li class="proj__item">
         <div class="proj__head">
           <span class="proj__year">2026</span>
+          <h2 class="proj__name"><a href="https://aizen.tomaris.ai" rel="noopener noreferrer" target="_blank">aizen</a></h2>
+          <span class="proj__role">at tomaris</span>
+          <span class="proj__badge">building</span>
+        </div>
+        <p class="proj__desc">Counter-drone detection software. A lot of detectors are trained on synthetic or clean data, so they mix up drones with birds and trees, especially when the drone is far away or it’s dark. Aizen is trained and tested on real footage, in daylight, at dusk, at night and in thermal, and it shows exactly where a detector fails by distance and by light. Interception is next.</p>
+        <ul class="proj__tags">
+          <li>computer-vision</li>
+          <li>thermal</li>
+          <li>detection</li>
+          <li>drones</li>
+        </ul>
+        <p class="proj__links">
+          <a href="https://aizen.tomaris.ai" rel="noopener noreferrer" target="_blank">aizen.tomaris.ai</a>
+        </p>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2026</span>
           <h2 class="proj__name"><a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">oqoo.ai</a></h2>
           <span class="proj__role">cto</span>
           <span class="proj__badge proj__badge--live">live</span>
         </div>
-        <p class="proj__desc">I run the technical side of this one. A marketplace for exam prep &mdash; IELTS, SAT, UNT, TOEFL, AP, IB, A-Level, NUET &mdash; connecting students with tutors across Central Asia. An operator verifies each tutor&rsquo;s identity, documents and real exam result; progress metrics are computed by the system so nobody can pad their own profile. Zero commission on lessons: students pay tutors directly and tutors keep the full fee.</p>
+        <p class="proj__desc">Tutoring marketplace for exam prep in Central Asia: IELTS, SAT, UNT, TOEFL, AP, IB, A-Level, NUET. Every tutor gets checked by an operator (ID, documents and their real exam score), and student progress is calculated by the system so nobody can fake their profile. The platform takes zero commission. Students pay tutors directly and tutors keep all of it.</p>
         <ul class="proj__tags">
           <li>marketplace</li>
           <li>scheduling</li>
           <li>payments</li>
           <li>edtech</li>
         </ul>
-        <p class="proj__links"><a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">oqoo.ai</a></p>
+        <p class="proj__links">
+          <a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">oqoo.ai</a>
+        </p>
       </li>
-
-
-
 
     </ol>
   </section>
@@ -102,9 +120,30 @@
   <section class="blk">
     <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects/uzbek-nlp</b></p>
     <div class="blk__out">
-      <p class="note">Open-source infrastructure for Uzbek, built with <a href="https://github.com/javohirmat" rel="noopener noreferrer" target="_blank">Javohir Matniyazov</a>. An analyser, a corpus and a benchmark &mdash; roughly the three things I spent a year <a href="writing/no-benchmark-for-uzbek.html">complaining did not exist</a>.</p>
+      <p class="note">Open-source tools for Uzbek, all built with <a href="https://github.com/javohirmat" rel="noopener noreferrer" target="_blank">Javohir Matniyozov</a>. A grammar benchmark, an analyser, a corpus and a generative benchmark. Basically the stuff I wrote a <a href="writing/no-benchmark-for-uzbek.html">whole post</a> complaining didn’t exist.</p>
     </div>
     <ol class="proj" style="margin-top:1.5rem">
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2026</span>
+          <h2 class="proj__name"><a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP</a></h2>
+          <span class="proj__role">first author</span>
+          <span class="proj__badge proj__badge--live">published</span>
+        </div>
+        <p class="proj__desc">A benchmark of 2,400 minimal pairs for Uzbek. A minimal pair is two sentences that are exactly the same except one small change makes one of them ungrammatical, and a model passes if it gives the right one a higher probability. 16 grammar topics with 150 pairs each. Twelve follow TurBLiMP (the Turkish one), four we designed ourselves. The sentences come from real Uzbek text (books, Wikipedia and legal codes), and five other native speakers checked a sample of 320 pairs and agreed 99.2% of the time.</p>
+        <p class="proj__desc">Every pair exists in three alphabets: current Latin, Cyrillic and the reformed Latin from the 2026 law. We tested 43 open models up to 36B parameters and 10 chat models like GPT, Claude and Gemini. Models trained on only one alphabet drop 5 to 48 points on the other one. And when a model doesn’t know the grammar, its choices just follow token count and familiar spelling, sometimes below chance, so the pair ends up measuring spelling instead of grammar. 31 pages.</p>
+        <ul class="proj__tags">
+          <li>benchmark</li>
+          <li>linguistics</li>
+          <li>minimal-pairs</li>
+          <li>evals</li>
+        </ul>
+        <p class="proj__links">
+          <a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">arXiv</a>
+          <a href="https://github.com/kattabeknorbaev/uzblimp" rel="noopener noreferrer" target="_blank">code &amp; data</a>
+        </p>
+      </li>
 
       <li class="proj__item">
         <div class="proj__head">
@@ -113,8 +152,8 @@
           <span class="proj__role">co-author</span>
           <span class="proj__badge">research</span>
         </div>
-        <p class="proj__desc">A morphological analyser and generator for Uzbek, built on top of Apertium&rsquo;s <code>apertium-uzb</code> transducer with roughly 4,400 lines of lexicon and rules added, plus a guesser for unknown words, a proper-noun layer, and a reading ranker trained without supervision on a book corpus. It takes Latin, Cyrillic or the 2026 Latin alphabet and returns UD-style lemma, UPOS and features. Coverage goes from 86% to 93% against upstream; lemma-and-features accuracy from 80% to 94%.</p>
-        <p class="proj__desc">It is a 0.9 research release and the README says so plainly &mdash; UPOS is still weak at 79%, the guesser is right about 60% of the time, and the gold set is only partly human-checked. Joint work with <a href="https://github.com/javohirmat" rel="noopener noreferrer" target="_blank">Javohir Matniyazov</a>. This is the <a href="writing/no-benchmark-for-uzbek.html">scaffolding problem</a> I keep writing about, approached from the other end.</p>
+        <p class="proj__desc">Morphological analyser and generator for Uzbek. It’s built on Apertium’s <code>apertium-uzb</code> with around 4,400 lines of lexicon and rules added, plus a guesser for unknown words, a proper-noun layer, and a ranker trained without supervision on a book corpus. Works in Latin, Cyrillic and the 2026 alphabet and gives you lemma, part of speech and features. Coverage went from 86% to 93%, lemma-and-features accuracy from 80% to 94%.</p>
+        <p class="proj__desc">It’s a 0.9 research release and the README says what’s still broken: part-of-speech is weak at 79%, the guesser is right about 60% of the time, and the test set is only partly human-checked.</p>
         <ul class="proj__tags">
           <li>nlp</li>
           <li>morphology</li>
@@ -134,8 +173,7 @@
           <span class="proj__role">co-author</span>
           <span class="proj__badge">dataset</span>
         </div>
-        <p class="proj__desc">The Constitution, twenty codes and four major laws of Uzbekistan &mdash; 25 texts, 7,368 articles, 971,000 words &mdash; cleaned, audited and made machine-readable in Uzbek Latin script, from the official lex.uz database. Plain text plus article-level JSONL, with a manifest carrying each file&rsquo;s official title, lex.uz document id, adoption date and SHA-256 so you can prove what you trained on.</p>
-        <p class="proj__desc">Built for RAG and LLM work on Uzbek legal text, where the alternative is scraping a government portal yourself and hoping. Data is CC0, code is MIT, and it&rsquo;s a dated snapshot rather than a live mirror &mdash; lex.uz stays the authority. Released by Tomaris AI.</p>
+        <p class="proj__desc">Uzbekistan’s Constitution, twenty codes and four major laws, cleaned up and made machine-readable from the official lex.uz database. 25 texts, 7,368 articles, around 971,000 words. Plain text plus one JSON record per article, and a manifest with each file’s official title, lex.uz id, adoption date and checksum, so you can prove exactly what you trained on. Made for RAG and LLM work on legal text. Data is CC0, code is MIT. It’s a snapshot, so lex.uz is still the real source. Released by Tomaris AI.</p>
         <ul class="proj__tags">
           <li>dataset</li>
           <li>legal-nlp</li>
@@ -156,8 +194,7 @@
           <span class="proj__role">co-author</span>
           <span class="proj__badge">benchmark</span>
         </div>
-        <p class="proj__desc">An open-ended benchmark for Uzbek. No multiple choice &mdash; the model has to write the answer. 336 items across three tracks: 162 competitive-programming tasks graded by actually running hidden tests, 74 maths and logic problems scored on the final answer, and 100 safety prompts that measure refusal accuracy and over-refusal separately, because a model that refuses everything is not safe, it&rsquo;s useless.</p>
-        <p class="proj__desc">v0.1, and the card says to treat the safety numbers as preliminary. Data sits behind a request-access gate on Hugging Face; licence is CC BY-NC for research evaluation.</p>
+        <p class="proj__desc">Open-ended benchmark for Uzbek. No multiple choice, the model has to write the answer. 336 items: 162 programming tasks that get graded by actually running hidden tests, 74 maths and logic problems, and 100 safety prompts. For safety we score two things separately, whether it refuses bad requests and whether it refuses normal ones for no reason. It’s v0.1, so the safety labels are still preliminary. Data is on Hugging Face behind a request form.</p>
         <ul class="proj__tags">
           <li>benchmark</li>
           <li>evals</li>
@@ -180,32 +217,17 @@
       <li class="proj__item">
         <div class="proj__head">
           <span class="proj__year">2025</span>
-          <h2 class="proj__name"><a href="https://conceptaa.com" rel="noopener noreferrer" target="_blank">conceptaa.com</a></h2>
-          <span class="proj__role">founder</span>
-          <span class="proj__badge proj__badge--live">live</span>
-        </div>
-        <p class="proj__desc">AI mind-mapping for students &mdash; paste in what you&rsquo;re trying to learn, get back a structure you can actually hold in your head. Built full-stack in React and TypeScript with ML-based structuring. Around 20,000 users across 15 countries and 100,000+ interactions.</p>
-        <ul class="proj__tags">
-          <li>react</li>
-          <li>typescript</li>
-          <li>ml</li>
-          <li>edtech</li>
-        </ul>
-        <p class="proj__links"><a href="https://conceptaa.com" rel="noopener noreferrer" target="_blank">conceptaa.com</a></p>
-      </li>
-
-      <li class="proj__item">
-        <div class="proj__head">
-          <span class="proj__year">2025</span>
           <h2 class="proj__name"><a href="https://braillebridge.xyz" rel="noopener noreferrer" target="_blank">braillebridge.xyz</a></h2>
           <span class="proj__role">founder</span>
           <span class="proj__badge proj__badge--live">live</span>
         </div>
-        <p class="proj__desc">Document access for blind readers. OCR pulls the text out of an image or a scan, and it comes back as Braille. Most documents that circulate here are photographs of paper, which makes them invisible to a screen reader &mdash; this closes that gap. Around 15,000 users and 89,000+ usage events.</p>
+        <p class="proj__desc">Turns documents into braille for blind readers. You give it a photo or a scan, OCR pulls out the text, and you get braille back. We’re partnered with the Blind Society of Uzbekistan and Sharoit Plus on it. Around 15,000 users.</p>
+        <p class="proj__desc">Right now I’m building a prototype of a cheaper braille printer, because the ones that exist are insanely expensive and really hard to get.</p>
         <ul class="proj__tags">
           <li>ocr</li>
           <li>react</li>
           <li>accessibility</li>
+          <li>hardware</li>
         </ul>
         <p class="proj__links">
           <a href="https://braillebridge.xyz" rel="noopener noreferrer" target="_blank">braillebridge.xyz</a>
@@ -216,21 +238,32 @@
       <li class="proj__item">
         <div class="proj__head">
           <span class="proj__year">2025</span>
-          <h2 class="proj__name">clauso</h2>
+          <h2 class="proj__name"><a href="https://conceptaa.com" rel="noopener noreferrer" target="_blank">conceptaa.com</a></h2>
           <span class="proj__role">founder</span>
-          <span class="proj__badge">archived</span>
+          <span class="proj__badge proj__badge--live">live</span>
         </div>
-        <p class="proj__desc">Terms of service are written to be agreed to, not read. Clauso ran them through an LLM and laid out what you were actually signing up for &mdash; who holds decision authority, where your risk sits &mdash; as cards a non-lawyer could follow. I built it and nobody used it, so it&rsquo;s archived. Still think the idea is right.</p>
+        <p class="proj__desc">AI mind-mapping. You put in a topic and it turns it into a visual map you can actually study from. React and TypeScript.</p>
+        <p class="proj__links"><a href="https://conceptaa.com" rel="noopener noreferrer" target="_blank">conceptaa.com</a></p>
       </li>
 
       <li class="proj__item">
         <div class="proj__head">
-          <span class="proj__year">2024</span>
+          <span class="proj__year">2025</span>
+          <h2 class="proj__name">clauso</h2>
+          <span class="proj__role">founder</span>
+          <span class="proj__badge">archived</span>
+        </div>
+        <p class="proj__desc">Read terms of service with an LLM and showed you what you’re actually agreeing to, like who gets to decide things and where your risk is. I built it, nobody used it, so it’s archived. I still think the idea is good tho.</p>
+      </li>
+
+      <li class="proj__item">
+        <div class="proj__head">
+          <span class="proj__year">2024&ndash;26</span>
           <h2 class="proj__name"><a href="https://github.com/kattabeknorbaev/himoya-scam-detector" rel="noopener noreferrer" target="_blank">himoya</a></h2>
           <span class="proj__role">creator</span>
           <span class="proj__badge">extension</span>
         </div>
-        <p class="proj__desc">A Chrome extension that catches scams aimed at Uzbek speakers &mdash; card drainers, data-breach panic scams, malicious APKs, phishing. It flags forged verification badges, unicode homoglyphs and the specific grammar of manufactured urgency, across 171 keyword patterns. Built it after watching a classmate&rsquo;s father come within one tap of sending $200 to a fake account. Thousands of people have used it since.</p>
+        <p class="proj__desc">Chrome extension that catches scams aimed at Uzbek users: card drainers, fake data-breach panic messages, malicious APKs, phishing. It looks for fake verification badges, look-alike characters and fake urgency, 171 patterns in total. I made it after my classmate’s dad almost sent $200 to a fake account. Thousands of people have used it.</p>
         <ul class="proj__tags">
           <li>browser-extension</li>
           <li>security</li>
@@ -238,7 +271,6 @@
         </ul>
         <p class="proj__links"><a href="https://github.com/kattabeknorbaev/himoya-scam-detector" rel="noopener noreferrer" target="_blank">source</a></p>
       </li>
-
 
     </ol>
   </section>
@@ -254,7 +286,7 @@
           <span class="proj__role">co-founder</span>
           <span class="proj__badge">non-profit</span>
         </div>
-        <p class="proj__desc">Free A-Level tutoring for students who couldn&rsquo;t reach any, mostly in villages. 12 teachers, 158 students. The first version burned volunteers out, so I rebuilt the system around rotating schedules capped at four students per cycle and question-led sessions submitted in advance &mdash; teacher retention went from 30% to 85%.</p>
+        <p class="proj__desc">Free A-Level tutoring for students who can’t get it otherwise, mostly in villages. In the first version about 7 out of 10 teachers quit, so I changed how it worked: max four students per teacher per cycle, and students send their question before the session. Teacher retention went from 30% to 85%. 12 teachers, 158 students. I wrote about it <a href="writing/volunteers-werent-the-problem.html">here</a>.</p>
         <ul class="proj__tags">
           <li>education</li>
           <li>operations</li>
@@ -263,12 +295,12 @@
 
       <li class="proj__item">
         <div class="proj__head">
-          <span class="proj__year">2024</span>
+          <span class="proj__year">2024&ndash;26</span>
           <h2 class="proj__name">bytebuddies</h2>
           <span class="proj__role">co-founder</span>
           <span class="proj__badge">club</span>
         </div>
-        <p class="proj__desc">A beginner programming and web development club at school. 28 members, 33 sessions, front-end and back-end. Every member finished with their own site or small app running.</p>
+        <p class="proj__desc">Programming and web dev club at school. 28 people, 33 sessions, front end and back end. Everyone finished with their own website or small app working.</p>
         <ul class="proj__tags">
           <li>teaching</li>
           <li>web</li>
@@ -282,7 +314,7 @@
           <span class="proj__role">developer</span>
           <span class="proj__badge">archived</span>
         </div>
-        <p class="proj__desc">Announcements, homework, feedback and an anonymous forum, all inside Telegram, because that&rsquo;s where everyone already was. Used across the school for two years.</p>
+        <p class="proj__desc">Announcements, homework, feedback and an anonymous forum, all inside Telegram, because that’s where everyone already was. The school used it for two years.</p>
         <ul class="proj__tags">
           <li>telegram-bot</li>
           <li>internal-tools</li>
@@ -302,7 +334,7 @@
           <h2 class="proj__name">tg premium connect</h2>
           <span class="proj__role">founder &amp; manager</span>
         </div>
-        <p class="proj__desc">Telegram Premium couldn&rsquo;t be bought here with the payment methods people actually have, so I built the bridge &mdash; 6,000+ users got access through local payment systems. I ran the growth side too: promotions across Instagram and Telegram that did 2.7M+ views nationwide.</p>
+        <p class="proj__desc">You couldn’t really buy Telegram Premium here with normal local cards, so I set it up so people could pay with local payment systems. 6,000+ people used it. I ran the promos too, on Instagram and Telegram, around 2.7M views.</p>
         <ul class="proj__tags">
           <li>telegram</li>
           <li>payments</li>
@@ -316,7 +348,7 @@
           <h2 class="proj__name">alpha hunters</h2>
           <span class="proj__role">content creator &amp; editor</span>
         </div>
-        <p class="proj__desc">Short-form video for a finance media channel with a 10,000+ audience &mdash; a memecoin channel, at the time. I made the non-promotional, risk-aware side of it in Premiere Pro; engagement went up about 25%. I&rsquo;ve since <a href="writing/leaving-crypto.html">written about leaving that world</a>, which I think is the more useful thing I got out of it.</p>
+        <p class="proj__desc">Short videos for a finance channel with 10k+ followers. It was a memecoin channel back then. I edited in Premiere Pro and engagement went up about 25%. I’ve since <a href="writing/leaving-crypto.html">written about leaving that world</a>.</p>
         <ul class="proj__tags">
           <li>premiere-pro</li>
           <li>short-form</li>
@@ -328,48 +360,24 @@
   </section>
 
   <section class="blk">
-    <p class="blk__cmd"><span class="sig">$</span> <b>cat ~/research/README</b></p>
+    <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/research</b></p>
     <div class="blk__out">
-      <h2>AI phishing detection for Uzbek Telegram users</h2>
-      <p>Lead researcher and author. I read through 1,000+ phishing samples looking for what the effective ones share &mdash; linguistic patterns, unicode homoglyphs, the psychology of engineered urgency &mdash; then built an NLP model that reaches 97.5% accuracy on them, plus a policy framework for acting on it.</p>
-      <p>The wider point: security research is overwhelmingly done in English, on English, and the tooling inherits that. Under-resourced language environments get the leftovers.</p>
-      <p>Published in the <em>American Journal of Engineering and Life Sciences</em>, 2025.</p>
-      <p class="proj__links"><a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">read the paper</a></p>
+      <ul class="posts">
+        <li><time>2026</time><span><a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP: A Benchmark of Linguistic Minimal Pairs for Uzbek in Three Alphabets</a> &middot; arXiv, first author, with Javohir Matniyozov</span></li>
+        <li><time>2026</time><span><a href="writing/apk-qoriqchi.html">Is &ldquo;APK Qo&rsquo;riqchi&rdquo; spying on you?</a> &middot; code review of an app on 1M+ phones</span></li>
+        <li><time>2025</time><span><a href="https://zenodo.org/records/17439674" rel="noopener noreferrer" target="_blank">AI phishing detection for Uzbek Telegram users</a> &middot; AJEL, lead author</span></li>
+      </ul>
 
-      <hr>
-
-      <h2>APK Qo&rsquo;riqchi &mdash; a code review</h2>
-      <p>An Android app that deletes APK files and blocks installs from outside the Play Store, promoted here by police channels and popular Telegram groups, published from a personal developer account that was renamed to <em>O&rsquo;zbekiston Respublikasi IIV</em> on 16 October. It&rsquo;s on more than a million phones. Nobody independent had looked at it, so I decompiled the current Play build &mdash; about 3,900 classes &mdash; and read it.</p>
-
-      <p><strong>It does not spy on you.</strong> No network code at all: no servers, no trackers, nowhere to send anything. No access to SMS, contacts, calls, location, camera or microphone. The accessibility service only watches the &ldquo;Install app?&rdquo; screen &mdash; it doesn&rsquo;t read Telegram or your banking apps. The signature checks out as a genuine Play build, untampered.</p>
-
-      <p><strong>Two things it does that you should know.</strong> It deletes <em>every</em> <code>.apk</code> in your Download folder, not only the ones that arrived over Telegram. And it blocks <em>every</em> install from outside the Play Store, not only Telegram files. Both are arguably the point, but neither is obvious from the listing.</p>
-
-      <p><strong>The risk is the permission set, not the code.</strong> The app holds accessibility (it can read any screen), all-files access, the list of every app you have installed, and internet. It doesn&rsquo;t misuse any of them today. But Android doesn&rsquo;t ask again when an app updates, the app can force an update when you open it, and there is no public audit. A future version could read the address bar, build a timeline of which apps you open and when, see whether a VPN is on and which banking or messaging apps you have, and send all of it somewhere &mdash; using permissions you already granted, with no new prompt and no way to know when it happened.</p>
-
-      <p>A critique published earlier claimed older versions sent APK hashes to VirusTotal. Version 1.2.15 has no network code at all, so whatever was true before, it isn&rsquo;t true of this build.</p>
-
-      <p>My advice: don&rsquo;t install it. Though the underlying idea &mdash; protecting people who can&rsquo;t easily spot a scam APK &mdash; is a good one, if it&rsquo;s taken seriously from here.</p>
-
-      <pre>Package:              com.baxtiyorov.security
-Version:              1.2.15 (versionCode 40)
-Base APK SHA-256:     ae0bd07afbcdf5f98b1465b45ba3e24165fc39b97f0370681701226cc10eded5
-Signing cert SHA-256: 1bb794a154ed8261bb9d30973803d05751823efb6a6d6c1a4df51248d94d552b
-Play stamp SHA-256:   3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d</pre>
-
-      <p class="note">This was a code review only. I didn&rsquo;t run the app on a phone or capture its network traffic. The findings apply to version 1.2.15 only, and every new version needs checking again.</p>
-
-      <p class="proj__links">
-        <a href="writing/apk-qoriqchi.html">read the full write-up</a>
-        <a href="https://telegra.ph/I-investigated-APK-Qoriqchi-Is-it-spying-on-you-10-21" rel="noopener noreferrer" target="_blank">telegraph original</a>
-      </p>
+      <h2 style="margin-top:2rem">the APK one, short version</h2>
+      <p>APK Qo&rsquo;riqchi is an Android app on more than a million phones here, pushed by police channels and published from a personal account that got renamed to <em>O&rsquo;zbekiston Respublikasi IIV</em> on 16 October. Nobody had actually checked it, so I decompiled the current Play version (about 3,900 classes) and went through it.</p>
+      <p>It doesn&rsquo;t spy on you. There&rsquo;s no network code at all, it can&rsquo;t read SMS, contacts, calls, location, camera or mic, and the accessibility service only watches the &ldquo;Install app?&rdquo; screen. But it deletes every <code>.apk</code> in your Download folder, it blocks every install from outside the Play Store, and it holds permissions that one silent update could start abusing. My advice is just don&rsquo;t install it. <a href="writing/apk-qoriqchi.html">Full write-up here.</a></p>
     </div>
   </section>
 
   <section class="blk">
     <p class="blk__cmd"><span class="sig">$</span> <b>ls ~/projects | tail</b></p>
     <div class="blk__out">
-      <p class="note">Half-finished things, experiments and forks live on <a href="https://github.com/kattabeknorbaev" rel="noopener noreferrer" target="_blank">GitHub</a>. If you want to talk about any of these, <a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a>.</p>
+      <p class="note">Half-finished stuff, experiments and forks are on <a href="https://github.com/kattabeknorbaev" rel="noopener noreferrer" target="_blank">GitHub</a>. Want to talk about any of this? <a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">Book 15 minutes</a>.</p>
     </div>
   </section>
 
@@ -396,7 +404,7 @@ Play stamp SHA-256:   3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b73
     <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
     <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
   </ul>
-  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; plain html &middot; &copy; 2026 Kattabek Norbaev</p>
 </footer>
 
 <script src="js/main.js"></script>

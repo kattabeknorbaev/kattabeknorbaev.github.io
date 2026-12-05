@@ -37,14 +37,14 @@
 
   function setTheme(name) {
     root.dataset.theme = name === 'green' ? 'green' : 'amber';
-    store.set('kb:theme', root.dataset.theme);
+    store.set('kb2:theme', root.dataset.theme);
     syncTools();
     return 'phosphor set to ' + root.dataset.theme + '.';
   }
 
   function setCrt(on) {
     root.dataset.crt = on ? 'on' : 'off';
-    store.set('kb:crt', root.dataset.crt);
+    store.set('kb2:crt', root.dataset.crt);
     syncTools();
     return 'scanlines ' + (on ? 'on' : 'off') + '.';
   }
@@ -202,7 +202,7 @@
         { label: 'now',      href: prefix + 'now.html',      note: 'what I am up to' },
         { label: 'home',     href: prefix + 'index.html',    note: 'back to the start' }
       ]);
-      say('also: book, whoami, contact, ls, theme, crt, date, neofetch, clear', 'dim');
+      say('also: book, paper, whoami, contact, ls, theme, crt, date, neofetch, clear', 'dim');
       say('tab completes, up/down walks your history. a few commands are not listed.', 'dim');
     },
 
@@ -213,9 +213,9 @@
     },
 
     whoami: function () {
-      say('kattabek norbayev');
-      say('co-founder & lead engineer @ tomaris.ai, cto @ oqoo.ai, sat instructor @ step12.', 'dim');
-      say('gap year, tashkent. type `about` for the rest.', 'dim');
+      say('kattabek norbaev');
+      say('co-founder & lead engineer @ tomaris.ai, cto @ oqoo.ai, teaching sat @ satashkent.', 'dim');
+      say('first author of uzblimp (arxiv). gap year in tashkent. type `about` for the rest.', 'dim');
     },
 
     contact: function () {
@@ -242,14 +242,15 @@
 
     pwd: function () { say('/home/kattabek' + location.pathname.replace(/\.html$/, '').replace(/\/index$/, '')); },
 
-    uname: function () { say('kattabek-web 1.0.0 handwritten-html x86_64 GNU/Curiosity'); },
+    uname: function () { say('kattabek-web 1.0.0 plain-html x86_64 GNU/Curiosity'); },
 
     echo: function (arg, rest) { say(rest || ''); },
 
     neofetch: function () {
       print(el('pre', null, LOGO));
-      say('host: tashkent, uzbekistan', 'dim');
-      say('shell: hand-written html, css, and about 200 lines of js', 'dim');
+      say('host: cs-ai', 'dim');
+      say('location: tashkent, uzbekistan', 'dim');
+      say('shell: plain html, css and one js file', 'dim');
       say('uptime: since ' + (document.body.dataset.since || '2026'), 'dim');
       say('packages: 0 (no framework, no build step, no trackers)', 'dim');
     },
@@ -258,6 +259,15 @@
       say('fifteen minutes, whenever suits you:');
       sayList([
         { label: 'cal.com', href: 'https://cal.com/kattabek-norbaev/15min', note: 'intro, a role, a project, funding' }
+      ]);
+    },
+
+    paper: function () {
+      say('UzBLiMP: A Benchmark of Linguistic Minimal Pairs for Uzbek in Three Alphabets');
+      say('kattabek norbaev, javohir matniyozov · arXiv 2612.01807 · 2026', 'dim');
+      sayList([
+        { label: 'arxiv', href: 'https://arxiv.org/abs/2612.01807', note: 'the paper' },
+        { label: 'code', href: 'https://github.com/kattabeknorbaev/uzblimp', note: 'code and data' }
       ]);
     },
 
@@ -276,7 +286,7 @@
 
     football: function () {
       say('side midfielder, presidential school samarkand.');
-      say('team lead, three interschool titles. still play whenever there are eleven of us.', 'dim');
+      say('team leader, three interschool titles. still play whenever there are enough of us.', 'dim');
     },
 
     interstellar: function () { say('favourite film. the docking scene. every single time.'); },
@@ -289,8 +299,15 @@
     },
 
     play: function () {
-      say('fever - buckshot & fakemink.');
-      say('on repeat more often than is reasonable.', 'dim');
+      say('wrapped 2026: 18,046 minutes. top genre pop rap.');
+      sayList([
+        { label: '1', href: 'https://open.spotify.com/search/Fever', note: 'fever' },
+        { label: '2', href: 'https://open.spotify.com/search/We%20Are%20The%20People', note: 'we are the people' },
+        { label: '3', href: 'https://open.spotify.com/search/Let%20Down%20%2B%20Choir', note: 'let down + choir' },
+        { label: '4', href: 'https://open.spotify.com/search/Phantom', note: 'phantom' },
+        { label: '5', href: 'https://open.spotify.com/search/Sailor%20Song', note: 'sailor song' }
+      ]);
+      say('top artists: esdeekid, elliot sutton, buckshot, udiennx, empire of the sun.', 'dim');
     },
 
 
@@ -323,7 +340,8 @@
   COMMANDS.quit = COMMANDS.exit;
   COMMANDS.cal = COMMANDS.meet = COMMANDS.call = COMMANDS.schedule = COMMANDS.book;
   COMMANDS.hi = COMMANDS.hey = COMMANDS.hello;
-  COMMANDS.music = COMMANDS.song = COMMANDS.play;
+  COMMANDS.music = COMMANDS.song = COMMANDS.wrapped = COMMANDS.spotify = COMMANDS.play;
+  COMMANDS.arxiv = COMMANDS.uzblimp = COMMANDS.research = COMMANDS.paper;
 
   var NAMES = Object.keys(COMMANDS).sort();
 

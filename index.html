@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="en" data-theme="amber" data-crt="on">
+<html lang="en" data-theme="green" data-crt="off">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Kattabek Norbaev — building in Tashkent</title>
-<meta name="description" content="Co-founder and lead engineer at Tomaris AI, CTO at Oqoo. 17, from Samarkand, on a gap year in Tashkent building Uzbek-language AI.">
+<meta name="description" content="Co-founder and lead engineer at Tomaris AI, CTO at Oqoo, first author of UzBLiMP. 17, from Samarkand, on a gap year in Tashkent.">
 <meta name="author" content="Kattabek Norbaev">
 <link rel="canonical" href="https://kattabeknorbaev.github.io/">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kattabeknorbaev.github.io/">
 <meta property="og:title" content="Kattabek Norbaev — building in Tashkent">
-<meta property="og:description" content="Co-founder and lead engineer at Tomaris AI, CTO at Oqoo. Building Uzbek-language AI.">
+<meta property="og:description" content="Co-founder and lead engineer at Tomaris AI, CTO at Oqoo, first author of UzBLiMP.">
 <meta name="twitter:card" content="summary">
 
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -22,14 +22,14 @@
 <link rel="stylesheet" href="css/style.css">
 
 <!-- Restore the visitor's theme before first paint, so it never flashes. -->
-<script>try{var d=document.documentElement,t=localStorage.getItem('kb:theme'),c=localStorage.getItem('kb:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
+<script>try{var d=document.documentElement,t=localStorage.getItem('kb2:theme'),c=localStorage.getItem('kb2:crt');if(t)d.dataset.theme=t;if(c)d.dataset.crt=c}catch(e){}</script>
 </head>
 
 <body data-since="2026">
 <a class="skip" href="#main">skip to content</a>
 
 <header class="bar">
-  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">tashkent</span><span class="bar__path">:~$</span></a>
+  <a class="bar__id" href="index.html"><span class="bar__user">kattabek</span><span class="bar__at">@</span><span class="bar__host">cs-ai</span><span class="bar__path">:~$</span></a>
   <nav class="bar__nav" aria-label="Primary">
     <a href="about.html">about</a>
     <a href="projects.html">projects</a>
@@ -37,8 +37,8 @@
     <a href="now.html">now</a>
   </nav>
   <div class="bar__tools">
-    <button class="tool" type="button" data-toggle="theme">amber</button>
-    <button class="tool" type="button" data-toggle="crt" aria-pressed="true" aria-label="Toggle scanlines">crt</button>
+    <button class="tool" type="button" data-toggle="theme">green</button>
+    <button class="tool" type="button" data-toggle="crt" aria-pressed="false" aria-label="Toggle scanlines">crt</button>
   </div>
 </header>
 
@@ -47,19 +47,17 @@
   <section class="blk">
     <p class="blk__cmd"><span class="sig">$</span> <b data-type>whoami</b></p>
     <div class="blk__out">
-      <h1>Hi, I&rsquo;m <strong>Kattabek</strong>.</h1>
+      <h1>Hi, I’m <strong>Kattabek</strong>.</h1>
 
-      <p>I&rsquo;m 17, from Samarkand, and in Tashkent for a gap year I didn&rsquo;t plan &mdash; a full scholarship to Yonsei fell through on a visa refusal, so I&rsquo;m building instead of studying.</p>
+      <p>I’m 17, from Samarkand. I’m on a gap year in Tashkent right now, and most of it goes into building stuff.</p>
 
-      <p>I co-founded <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a> and lead its engineering. It&rsquo;s an AI platform for the Uzbek language: I collected and cleaned the training data, fine-tuned the model on rented GPUs, and built the thing around it &mdash; API, RAG, auth, web app. Uzbek is a low-resource language, which means most of the work is the part nobody writes blog posts about. A thousand or so users since launch.</p>
+      <p>The main thing is <a href="https://tomaris.ai" rel="noopener noreferrer" target="_blank">Tomaris</a>. I co-founded it and I lead the engineering. It’s an AI platform for the Uzbek language. I collected and cleaned the training data myself, fine-tuned the model on rented GPUs, and built everything around it: the API, RAG, auth and the web app. Around a thousand people have used it so far. Inside Tomaris we’re also building <a href="https://aizen.tomaris.ai" rel="noopener noreferrer" target="_blank">Aizen</a>, which is counter-drone detection trained on real footage instead of renders.</p>
 
-      <p>I&rsquo;m also CTO at <a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">Oqoo</a>, a tutoring marketplace for Central Asia &mdash; verified tutors for IELTS, SAT, UNT and the rest, with the platform taking nothing out of the lesson.</p>
+      <p>I’m also first author on a new paper, <a href="https://arxiv.org/abs/2612.01807" rel="noopener noreferrer" target="_blank">UzBLiMP</a>. It tests whether language models actually know Uzbek grammar, in all three alphabets we write in. I did it with Javohir Matniyozov, same person I build the rest of our Uzbek NLP stuff with.</p>
 
-      <p>I also teach SAT at <a href="https://step12.uz" rel="noopener noreferrer" target="_blank">Step12</a>, which is the part that keeps me honest. It&rsquo;s hard to hide behind jargon in front of a room of teenagers.</p>
+      <p>On top of that I’m CTO at <a href="https://oqoo.ai" rel="noopener noreferrer" target="_blank">Oqoo</a>, a tutoring marketplace for Central Asia, and I teach SAT at <a href="https://satashkent.uz" rel="noopener noreferrer" target="_blank">SATashkent</a>.</p>
 
-      <p>Earlier things were built for Uzbek users specifically &mdash; a <a href="projects.html">browser extension</a> that catches scams written in Uzbek, an OCR tool that turns documents into Braille, a mind-mapping app. About 35,000 people across 15 countries have used something I made. Same thread runs through all of it: most software is designed for someone else&rsquo;s language, someone else&rsquo;s bandwidth, someone else&rsquo;s eyesight. I&rsquo;d rather build the version that assumes you&rsquo;re here.</p>
-
-      <p>Right now I&rsquo;m moving around a fair bit, working on university applications, and trying to raise funding for Tomaris. If any of those is something you can help with, the calendar link is below.</p>
+      <p>Before all of this I made smaller things. A browser extension that catches scams written in Uzbek, a tool that turns documents into braille, a mind-mapping app, and one thing nobody used. It’s all on the <a href="projects.html">projects</a> page, including the flop.</p>
     </div>
   </section>
 
@@ -67,10 +65,10 @@
     <p class="blk__cmd"><span class="sig">$</span> <b data-type>ls</b></p>
     <div class="blk__out">
       <ul class="dir">
-        <li><a href="about.html">about/</a><span>the long version</span></li>
-        <li><a href="projects.html">projects/</a><span>what I&rsquo;m building</span></li>
-        <li><a href="writing.html">writing/</a><span>notes, when I have something to say</span></li>
-        <li><a href="now.html">now/</a><span>what I&rsquo;m doing this month</span></li>
+        <li><a href="about.html">about/</a><span>the longer version</span></li>
+        <li><a href="projects.html">projects/</a><span>stuff I’ve built</span></li>
+        <li><a href="writing.html">writing/</a><span>things I couldn’t stop thinking about</span></li>
+        <li><a href="now.html">now/</a><span>what I’m doing this month</span></li>
       </ul>
     </div>
   </section>
@@ -80,8 +78,8 @@
     <div class="blk__out">
       <p class="status">
         <span class="status__dot">&#9679;</span>
-        <span class="status__text">Open to opportunities, always &mdash; <a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book fifteen minutes</a>.</span>
-        <span class="status__note">Or <a href="mailto:kattabeknorbayev@gmail.com">email</a> / <a href="https://t.me/NorbayevKattabek" rel="noopener noreferrer" target="_blank">Telegram</a> &mdash; Telegram is faster. In the prompt below, type <code>book</code>.</span>
+        <span class="status__text">Open to opportunities, always. <a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">Book 15 minutes</a> if you want to talk.</span>
+        <span class="status__note">Or <a href="mailto:kattabeknorbayev@gmail.com">email</a> / <a href="https://t.me/NorbayevKattabek" rel="noopener noreferrer" target="_blank">Telegram</a>, Telegram is faster. You can also type <code>book</code> in the prompt below.</span>
       </p>
     </div>
   </section>
@@ -111,7 +109,7 @@
     <li><a href="mailto:kattabeknorbayev@gmail.com">email</a></li>
     <li><a href="https://cal.com/kattabek-norbaev/15min" rel="noopener noreferrer" target="_blank">book a call</a></li>
   </ul>
-  <p class="foot__meta">no trackers &middot; no cookies &middot; hand-written html &middot; &copy; 2026 Kattabek Norbaev</p>
+  <p class="foot__meta">no trackers &middot; no cookies &middot; plain html &middot; &copy; 2026 Kattabek Norbaev</p>
 </footer>
 
 <script src="js/main.js"></script>
