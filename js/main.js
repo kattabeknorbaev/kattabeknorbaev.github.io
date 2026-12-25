@@ -311,6 +311,27 @@
 
     cs2: function () { say('my rank is not a public API. try `book` instead.'); },
 
+    /* A random 20-move scramble for a 3x3. The faces are listed in opposite
+       pairs, so f >> 1 is the axis. Never the same face twice in a row, and
+       never a third turn on one axis (R L R), because those just cancel out. */
+    cube: function () {
+      var faces = 'RLUDFB';
+      var turns = ['', "'", '2'];
+      var moves = [];
+      var last = -1;
+      var before = -1;
+      while (moves.length < 20) {
+        var f = Math.floor(Math.random() * 6);
+        if (f === last) continue;
+        if (before > -1 && f >> 1 === last >> 1 && last >> 1 === before >> 1) continue;
+        moves.push(faces[f] + turns[Math.floor(Math.random() * 3)]);
+        before = last;
+        last = f;
+      }
+      say(moves.join(' '));
+      say('3x3 scramble, white on top, green in front. type `cube` for another one.', 'dim');
+    },
+
     weather: function () {
       say('ideal: rain, cloud, low light, just enough wind to notice.');
       say('everything gets done in that.', 'dim');
@@ -360,6 +381,7 @@
   COMMANDS.hi = COMMANDS.hey = COMMANDS.hello;
   COMMANDS.music = COMMANDS.song = COMMANDS.wrapped = COMMANDS.spotify = COMMANDS.play;
   COMMANDS.arxiv = COMMANDS.uzblimp = COMMANDS.research = COMMANDS.paper;
+  COMMANDS.scramble = COMMANDS.rubik = COMMANDS.cube;
 
   var NAMES = Object.keys(COMMANDS).sort();
 
